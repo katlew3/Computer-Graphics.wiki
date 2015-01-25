@@ -13,7 +13,8 @@
   <dd>Deals with windows</dd>
 </dl>
 ---
-    glfwWindowHint(GLFW_CONTEXT_VERSIONMAJOR, 3)
+```glfwWindowHint(GLFW_CONTEXT_VERSIONMAJOR, 3)```
  * we want openGL
-    GLFWwindow* window
-    glewInit // query your graphics card, include extensions
+```GLFWwindow* window
+glewInit // query your graphics card, include extensions
+```
