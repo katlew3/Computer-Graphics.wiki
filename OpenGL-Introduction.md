@@ -15,6 +15,7 @@
 ---
 ```glfwWindowHint(GLFW_CONTEXT_VERSIONMAJOR, 3)```
  * we want openGL  
-```GLFWwindow* window
+```c++
+GLFWwindow* window
 glewInit // query your graphics card, include extensions
 ```
