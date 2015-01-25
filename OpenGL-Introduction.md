@@ -10,5 +10,8 @@
   <dd>U - Utility </dd>
 
   <dt>GLFW</dt>
-  <dd>deals with windows</dd>
+  <dd>Deals with windows</dd>
 </dl>
+---
+* glfwWindowHint(GLFW_CONTEXT_VERSIONMAJOR, 3)
+ * we want openGL
