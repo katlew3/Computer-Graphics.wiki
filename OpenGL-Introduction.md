@@ -47,9 +47,8 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <dl>
 <dt>VAO</dt>
 <dd>
-* Attribute
-* Tells you what the structure of the data are
-* How to access it
-> I'm going to hand you a bunch of data, every 3rd entry is a color entry
-</dd>
-</dl>
+Attribute
+<li>Tells you what the structure of the data are
+<li>How to access it
+<blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry
+</blockquote>
