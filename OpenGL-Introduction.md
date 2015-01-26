@@ -233,4 +233,4 @@ glGlear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
 <dt> - Takes something in R3 and it loses dimensions, Cannot increase <br> - Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
 
 ##### Next to come
-[picking an openGL hack](http://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/)
+[Picking an openGL hack](http://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/)
