@@ -122,14 +122,11 @@ GL_STATIC_DRAW // declare it's going to get used for drawing
 * We're going to use the attribute ```glBindBuffer(GL_ARRAY_BUFFER, vertexbuffer);```
 * Dealing w/ VAO
 
-```glVertexAttribPointer(```
+```C++
+glVertexAttribPointer()
+```
 * Structure how we're going to use that buffer
 * Specify VA
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
 
  0 | Come in as entry # 0 
 ---|---
