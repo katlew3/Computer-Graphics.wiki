@@ -85,8 +85,9 @@ glBindVertexArray(VertexArrayID);
 <dd> Whatever comes below is about this vertex array that we've given this ID to
 </dl> 
 * Create a triangle  
-```Vector_buffer_data[]```
-
+```C++
+Vector_buffer_data[]
+```
 * Drawing our triangle
 <dl>
 <dt>VBO</dt>
