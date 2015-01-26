@@ -47,7 +47,7 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <dl>
 <dt>VAO</dt>
 <dd>
-Attribute
+<li><b>Attribute</b>
 <li>Tells you what the structure of the data are
 <li>How to access it
 <blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry</blockquote>
@@ -55,5 +55,8 @@ Attribute
 
 <dt>VBO</dt>
 <dd>
+<li><b>Buffer</b>
+<li>Will tell us what data are accessible, storage buffer, where you're sending data from the CPU to GPU
+
 </dd>
 </dl>
