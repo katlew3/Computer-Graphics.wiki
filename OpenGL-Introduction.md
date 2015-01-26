@@ -57,6 +57,10 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <dd>
 <li><b>Buffer</b>
 <li>Will tell us what data are accessible, storage buffer, where you're sending data from the CPU to GPU
-
+<li>Transfer a model that you created in maya
+<li> Read it in CPU > if you wanted to do something on the graphics card w/ that data pack it into a 
+buffer
+<li> Vertex buffer object and then hand it over to that graphics processing unit
+<li> buffer has actual data in it
 </dd>
 </dl>
