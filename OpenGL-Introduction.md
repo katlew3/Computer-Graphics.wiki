@@ -134,3 +134,9 @@ glVertexAttribPointer()
 GL_FLOAT | Type 
 GL_FALSE | Normalized? 
 0 | Stride -> how big to get to the next element 
+
+```C++
+glDrawArray
+```
+* Take / interpret array as bunch of traingles
+* 3 vertices starting @ 0
