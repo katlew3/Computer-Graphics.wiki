@@ -64,3 +64,23 @@ buffer
 <li> buffer has actual data in it
 </dd>
 </dl>
+---
+### Tutorial 2
+```C++
+Gluint VertexArrayID; // VAO 
+```
+* I want to have a handle (a name / int) to name this object that I'm going to create
+* O is just the object, just talking about VA
+* Describes the structure
+* Give me something to name this by, generate something that I can use
+* That something might be #55 which hasn't been used by ```vertexArrayID```
+* Give me a new #
+```C++
+glBindVertexArray(VertexArrayID);
+```
+* I'm going to talk about this particular 1
+* openGL is not object oriented but is state based
+<dl>
+<dt> State 
+<dd> Whatever comes below is about this vertex array that we've given this ID to
+</dl> 
