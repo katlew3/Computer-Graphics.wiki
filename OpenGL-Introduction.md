@@ -155,4 +155,4 @@ glDrawArray
 
 ###### Math
 <dl> <dd> Projection 
-<dt> Takes something in R3 and it loses dimensions <br> Cannot increase <br> Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
+<dt> - Takes something in R3 and it loses dimensions, Cannot increase <br> - Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
