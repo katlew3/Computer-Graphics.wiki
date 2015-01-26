@@ -48,14 +48,25 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <dt>VAO</dt>
 <dd>
 <li><b>Attribute</b>
-<li>Tells you what the structure of the data are
+<li>What is the structure of the objects / data
 <li>How to access it
 <blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry</blockquote>
 </dd>
+* **Generation** both for VAO & VBO
+ * Give me another that hasn't been used in the system
+ * I will call an attribute being used by that # (ID)
+* Bind
+ * From now on what comes below this pertains to the object we just bound
+ * If we read in any data it'll be read into that buffer
+* Enable
+ * Going to talk about something that has a subscript J
+ * Means to communicate betw CPU & GPU
+ * J is the jth argument to the vertex shader
 
 <dt>VBO</dt>
 <dd>
-<li><b>Buffer</b>
+<li><b>Buffer </b>
+<li>Array that contains the data
 <li>Will tell us what data are accessible, storage buffer, where you're sending data from the CPU to GPU
 <li>Transfer a model that you created in maya
 <li> Read it in CPU > if you wanted to do something on the graphics card w/ that data pack it into a 
@@ -64,6 +75,7 @@ buffer
 <li> buffer has actual data in it
 </dd>
 </dl>
+
 ---
 ### Tutorial 2
 ```C++
@@ -140,3 +152,7 @@ glDrawArray
 ```
 * Take / interpret array as bunch of traingles
 * 3 vertices starting @ 0
+
+###### Math
+<dl> <dd> Projection 
+<dt> Takes something in R3 and it loses dimensions <br> Cannot increase <br> Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
