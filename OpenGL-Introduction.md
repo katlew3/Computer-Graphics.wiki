@@ -174,7 +174,20 @@ glVertexAttribPointer()
 GL_FLOAT | Type 
 GL_FALSE | Normalized? 
 0 | Stride -> how big to get to the next element 
+---
+###### Tutorial 2 in Review
+* load shaders
+* read code from a file
+* load shaders reads in a bunch of strings that will be compiled into the runnable GPU, runnable shader program
 
+<dl>
+<dt>Vertex Shader
+<dd> A long string in the syntax allowed to you by the syntax description <br> - version 330 core = 3.3
+</dl>
+
+* Layout ( location = 0 )
+ * in vec3 vertexPosition_modelspace;
+ *  
 
 ###### Math
 <dl> <dd> Projection 
