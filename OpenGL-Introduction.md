@@ -105,7 +105,7 @@ glVertexAttribPointer
 * ascii char will become shaders
 
 ---
-### Tutorial 2
+### [Tutorial 2](http://www.opengl-tutorial.org/beginners-tutorials/tutorial-2-the-first-triangle/)
 ```C++
 Gluint VertexArrayID; // VAO 
 ```
@@ -232,3 +232,5 @@ glGlear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
 <dl> <dd> Projection 
 <dt> - Takes something in R3 and it loses dimensions, Cannot increase <br> - Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
 
+##### Next to come
+[picking an openGL hack](http://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/)
