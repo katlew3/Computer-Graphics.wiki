@@ -18,4 +18,28 @@
 ```C++
 GLFWwindow* window
 glewInit // query your graphics card, include extensions
+glfwSetInputMode(window, GLFW_STICKY_KEYS, GL_TRUE)
 ```
+* GLFW_STICKY_KEYS - events
+* openGL internally runs an infinite loop
+```C++
+glfwPollEvents() 
+```
+* cache events
+* talks to your outside window system
+* poll the events 
+ * ex. Mouse click
+```C++
+glfwSwapBuffers(window)
+```
+* 1 buffer - hardware accesses & updates so you don't see flickering
+* 2nd buffer - runs openGL
+* Back buffer becomes front buffer
+ * If you don't put that
+  * Remove that from your code and if you were alternating red to green
+  * you will see nothing
+
+* Here is your infinite loop
+```C++
+while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(window) == 0);
+---
