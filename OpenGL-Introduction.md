@@ -87,10 +87,11 @@ glBindVertexArray(VertexArrayID);
 * Create a triangle  
 ```Vector_buffer_data[]```
 
-* Drawing our triangle  
-<dl><dt>VBO
-<dd>Vertex Buffer
-<dd> Give a handle, # pointing to it
+* Drawing our triangle
+<dl>
+<dt>VBO</dt>
+<dd>Vertex Buffer </dd>
+<dd> Give a handle, # pointing to it </dd>
 </dl>
 ```glGenBuffers```
 * gives you back the #
