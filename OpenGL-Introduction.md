@@ -94,7 +94,9 @@ Vector_buffer_data[]
 <dd>Vertex Buffer </dd>
 <dd> Give a handle, # pointing to it </dd>
 </dl>
-```glGenBuffers```
+```C++
+glGenBuffers 
+```
 * gives you back the #
 ```C++
 &vertexbuffer // going to have some int assoc w/ it
