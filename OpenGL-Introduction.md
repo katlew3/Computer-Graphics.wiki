@@ -51,6 +51,9 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <li>What is the structure of the objects / data
 <li>How to access it
 <blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry</blockquote>
+<li> <b>VA Pointer 
+<li> Structure details
+<li> Disable, no longer talking about the jth entry of array
 </dl>
 * **Generation** both for VAO & VBO
  * Give me another that hasn't been used in the system
@@ -63,10 +66,15 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
  * Means to communicate betw CPU & GPU
  * J is the jth argument to the vertex shader
 
+
 <dt>VBO</dt>
 <dd>
 <li><b>Buffer </b>
 <li>Array that contains the data
+```C++
+B.Data // data command
+Bind // bind to 0, equal to mil
+```
 <li>Will tell us what data are accessible, storage buffer, where you're sending data from the CPU to GPU
 <li>Transfer a model that you created in maya
 <li> Read it in CPU > if you wanted to do something on the graphics card w/ that data pack it into a 
