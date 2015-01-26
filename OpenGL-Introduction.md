@@ -84,6 +84,26 @@ buffer
 </dd>
 </dl>
 
+```C++
+glDrawArray
+```
+* Take / interpret array as bunch of traingles
+* 3 vertices starting @ 0
+
+* Bind
+ * Fill something into it
+```C++
+glBufferData
+```
+* go back to the VAO
+ * enable it > talking about the 0th entry
+ * we're going to put something & disable it
+```C++
+glVertexAttribPointer
+```
+* how data is going to be understood
+* ascii char will become shaders
+
 ---
 ### Tutorial 2
 ```C++
@@ -155,11 +175,6 @@ GL_FLOAT | Type
 GL_FALSE | Normalized? 
 0 | Stride -> how big to get to the next element 
 
-```C++
-glDrawArray
-```
-* Take / interpret array as bunch of traingles
-* 3 vertices starting @ 0
 
 ###### Math
 <dl> <dd> Projection 
