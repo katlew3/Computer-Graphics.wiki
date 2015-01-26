@@ -84,3 +84,35 @@ glBindVertexArray(VertexArrayID);
 <dt> State 
 <dd> Whatever comes below is about this vertex array that we've given this ID to
 </dl> 
+* Create a triangle
+```Vector_buffer_data[]```
+
+*Drawing our triangle
+<dl><dt>VBO
+<dd>Vertex Buffer
+<dd> Give a handle, # pointing to it
+</dl>
+```glGenBuffers```
+* gives you back the #
+```C++
+&vertexbuffer // going to have some int assoc w/ it
+
+glBindBuffer(GL_ARRAY_BUFFER, vertexbuffer);
+```
+* talks about something of type ```GL_ARRAY_BUFFER // constant```
+* assoc w/ some location in memory
+* now something actually happens
+```C++
+// declare it's going to get used for drawing
+glBufferData(GL_ARRAY_BUFFER, sizeof(g_vertex_buffer_data), g_vertex_buffer_data, GL_STATIC_DRAW); 
+```
+* put something into buffer
+* there is a location in storage we're going to access
+* say how large this array is going to be
+* and what it's going to get filled with
+```g_vertex_buffer_data``` - triangle that we defined before
+```GL_STATIC_DRAW // declare it's going to get used for drawing```
+* we just filled the buffer
+
+*We're going to use the attribute ```glBindBuffer(GL_ARRAY_BUFFER, vertexbuffer);```
+* Dealing w/ VAO
