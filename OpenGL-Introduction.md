@@ -42,4 +42,14 @@ glfwSwapBuffers(window)
 * Here is your infinite loop
 ```C++
 while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(window) == 0);
+```
 ---
+<dl>
+<dt>VAO</dt>
+<dd>
+* Attribute
+* Tells you what the structure of the data are
+* How to access it
+> I'm going to hand you a bunch of data, every 3rd entry is a color entry
+</dd>
+</dl>
