@@ -200,6 +200,30 @@ GL_FALSE | Normalized?
  * specified that its buffer corresponds to entry j, location = entry j
  * therefore, what the buffer content will be matched w/ vertex position model space
  * specifies the space in which the model was built
+
+* Vertex is an object
+ * "in" input data
+
+```glPosition.xyz```
+* compiler knows that's something special
+* b/c if you have a vertex object > it will output a vertex position
+
+* Assign a triple to a triple
+> overloaded, set the 2 triples equal to each other
+
+```gl_position.w```
+* you can access ** .x ** & ** .z **
+> What if you removed gl_Position.w ?
+```C++
+glGlear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+```
+* Projection happens
+
+* Compute stuff on GPU, transfer as little as possible efore going to CPU
+* transform triangles on GPU
+* convert curve into linear line segments > GPU
+
 ###### Math
 <dl> <dd> Projection 
 <dt> - Takes something in R3 and it loses dimensions, Cannot increase <br> - Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
+
