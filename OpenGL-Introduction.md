@@ -187,8 +187,19 @@ GL_FALSE | Normalized?
 
 * Layout ( location = 0 )
  * in vec3 vertexPosition_modelspace;
- *  
+ * enable j
+ * disable
+ * VAO 
+ > jth arg that we're specifying
+ * the jth argument we were specifying > will come in as location j
+ * in our case b/c we specify j = 0, it's location = 0
 
+ * 0th argument is going to be an incoming obj of type vec3 called ```vertexPosition_modelspace```
+  * vertices of the triangle
+ * packed it in the buffer
+ * specified that its buffer corresponds to entry j, location = entry j
+ * therefore, what the buffer content will be matched w/ vertex position model space
+ * specifies the space in which the model was built
 ###### Math
 <dl> <dd> Projection 
 <dt> - Takes something in R3 and it loses dimensions, Cannot increase <br> - Projection is any operator that if you apply it twice it's the same as if you apply it once </dl>
