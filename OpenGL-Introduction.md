@@ -217,6 +217,7 @@ glPosition.xyz
 gl_position.w
 ```
 * you can access **.x** & **.z** 
+
 > What if you removed gl_Position.w ?
 ```C++
 glGlear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
