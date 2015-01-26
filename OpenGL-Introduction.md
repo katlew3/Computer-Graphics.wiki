@@ -51,7 +51,7 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 <li>What is the structure of the objects / data
 <li>How to access it
 <blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry</blockquote>
-</dd>
+</dl>
 * **Generation** both for VAO & VBO
  * Give me another that hasn't been used in the system
  * I will call an attribute being used by that # (ID)
