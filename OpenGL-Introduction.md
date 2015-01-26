@@ -126,9 +126,14 @@ GL_STATIC_DRAW // declare it's going to get used for drawing
 * Structure how we're going to use that buffer
 * Specify VA
 
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
  0 | Come in as entry # 0 
 ---|---
  3 | Size 3  
 GL_FLOAT | Type 
- GL_FALSE | Normalized? 
- 0 | Stride -> how big to get to the next element 
+GL_FALSE | Normalized? 
+0 | Stride -> how big to get to the next element 
