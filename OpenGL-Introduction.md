@@ -113,9 +113,11 @@ glBufferData(GL_ARRAY_BUFFER, sizeof(g_vertex_buffer_data), g_vertex_buffer_data
 * put something into buffer
 * there is a location in storage we're going to access
 * say how large this array is going to be
-* and what it's going to get filled with
-```g_vertex_buffer_data``` - triangle that we defined before
-```GL_STATIC_DRAW // declare it's going to get used for drawing```
+* and what it's going to get filled with  
+```C++
+g_vertex_buffer_data // triangle that we defined before
+GL_STATIC_DRAW // declare it's going to get used for drawing
+```
 * we just filled the buffer
 * We're going to use the attribute ```glBindBuffer(GL_ARRAY_BUFFER, vertexbuffer);```
 * Dealing w/ VAO
