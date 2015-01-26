@@ -50,5 +50,10 @@ while(glfwGetKey(window, GLFW_KEY_ESCAPE != GLFW_PRESS && glfwWindowShouldClose(
 Attribute
 <li>Tells you what the structure of the data are
 <li>How to access it
-<blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry
-</blockquote>
+<blockquote>I'm going to hand you a bunch of data, every 3rd entry is a color entry</blockquote>
+</dd>
+
+<dt>VBO</dt>
+<dd>
+</dd>
+</dl>
