@@ -204,14 +204,18 @@ GL_FALSE | Normalized?
 * Vertex is an object
  * "in" input data
 
-```glPosition.xyz```
+```C++
+glPosition.xyz
+```
 * compiler knows that's something special
 * b/c if you have a vertex object > it will output a vertex position
 
 * Assign a triple to a triple
 > overloaded, set the 2 triples equal to each other
 
-```gl_position.w```
+```C++
+gl_position.w
+```
 * you can access ** .x ** & ** .z **
 > What if you removed gl_Position.w ?
 ```C++
