@@ -1,5 +1,3 @@
-###Bezier Curves
-
 Homework - Wikipedia Page - Bezier Curve
 
 * control points, will be numbers * some functions (coefficients)
@@ -23,3 +21,6 @@ Homework - Wikipedia Page - Bezier Curve
 * really really smooth, look at 1st 3 points
 * you can look at shape of control structure to see what type of geometry you're creating
 * caricature of the final mathematics exact curve
+
+* Algebraically we see the average of the average
+> Coefficients of the derivatives are the differences of the coefficients
