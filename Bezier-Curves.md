@@ -1,4 +1,7 @@
 ###Bezier Curves
+
+Wikipedia Page - Bezier Curve
+
 * control points, will be numbers * some functions (coefficients)
 * coefficients & control points are the same thing for Bezier form
 * when t = 0, you're always in 1st point, t = 1, you're always at last point
@@ -13,3 +16,8 @@
  * Curving of the curve, you'd look at the 1st 3 contorl points
  * as you outline your curve, those 3 points will give you shape that you're looking for
  * shape = curvature
+
+* Put them together
+* connect pieces, reuse P3 for the next piece
+* to make them smoothly connected you continue line P2 to next one, have it tangent continuous
+* really really smooth, 1st 3 points > 
