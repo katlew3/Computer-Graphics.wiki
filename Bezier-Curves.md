@@ -23,4 +23,5 @@ Homework - Wikipedia Page - Bezier Curve
 * caricature of the final mathematics exact curve
 
 * Algebraically we see the average of the average
-> Coefficients of the derivatives are the differences of the coefficients
+
+> Coefficients of the derivatives are the differences of the coefficients / control pts
