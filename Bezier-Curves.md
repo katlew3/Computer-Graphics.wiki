@@ -53,11 +53,11 @@ Homework - Wikipedia Page - Bezier Curve
 * _never use the power form for graphics_
 
 <dl>
-<dd>Polynomial </dd>
-<dt> What is a polynomial as opposed to Bezier form / in power form <br>
+<dt>Polynomial </dt>
+<dd> What is a polynomial as opposed to Bezier form / in power form <br>
  - A polynomial isn't a curve, it's a scalar valued, when you multiply it times those coefficients it gets you to R2 space <br>
 - curve it self is something you trace out<br>
 - polynomial - function, you only have 1 val for every pt in the domain<br>
 - you can differentiate it as often as you want<br>
 - polynomial - infinitely differential constant, express it in Bezier form, where it's (1-t)^3 * 3(1-t^2)t
-</dl>
+</dd>
