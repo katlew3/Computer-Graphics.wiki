@@ -40,3 +40,4 @@ Homework - Wikipedia Page - Bezier Curve
 * our whole probability space adds up 1, breaking it up into pieces that we assoc w/ vertices
 * as you walk through probability space, take weights that sum to 1
 * attach to it the vertex which is the coefficient / control point
+*  **Formula can be written out into B_P0P1P2P3P4P5(t) = B(t) expression**
