@@ -14,7 +14,7 @@ Homework - Wikipedia Page - Bezier Curve
  * Curving of the curve, you'd look at the 1st 3 control points
  * as you outline your curve, those 3 points will give you shape that you're looking for
  * shape = curvature
-
+---
 * Put them together
 * connect pieces, reuse P3 for the next piece
 * to make them smoothly connected you continue line P2 to next one, have it tangent continuous
@@ -22,7 +22,7 @@ Homework - Wikipedia Page - Bezier Curve
 * you can look at shape of control structure to see what type of geometry you're creating
 * caricature of the final mathematics exact curve
 * Algebraically we see the average of the average
-
+---
 > Coefficients of the derivatives are the differences of the coefficients / control pts
 
 * Degree 1 - Linear
