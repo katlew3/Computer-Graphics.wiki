@@ -30,3 +30,10 @@ Homework - Wikipedia Page - Bezier Curve
 * Degree 3 - Cubic
 * Degree 4 - Quartet
 
+#####Recursive Definition
+* subscript > list every point that had some influence on the value
+* Jorg used 2 subscripts who's son who is the degree to be resolved
+* some of the subscripts was the level at which you were, level 0 was the answer
+
+#####Explicit Definition
+* bb form can also be binomial
