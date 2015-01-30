@@ -37,3 +37,6 @@ Homework - Wikipedia Page - Bezier Curve
 
 #####Explicit Definition
 * bb form can also be binomial
+* our whole probability space adds up 1, breaking it up into pieces that we assoc w/ vertices
+* as you walk through probability space, take weights that sum to 1
+* attach to it the vertex which is the coefficient / control point
