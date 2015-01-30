@@ -26,6 +26,7 @@ Homework - Wikipedia Page - Bezier Curve
 > Coefficients of the derivatives are the differences of the coefficients / control pts
 
 * Degree 1 - Linear
-* Degree 2 - 
-* Degree 3 - cubic
-* Degree 4 - quadratic
+* Degree 2 - Quadratic
+* Degree 3 - Cubic
+* Degree 4 - Quartet
+
