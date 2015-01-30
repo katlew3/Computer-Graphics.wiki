@@ -47,3 +47,7 @@ Homework - Wikipedia Page - Bezier Curve
 * n choose 0 is 1, 0! = 1
 * n choose 1 is n
 * n choose 2 is 
+
+#####Polynomial Form
+* This is wrong, this is the power form
+* _never use the power form for graphics_
