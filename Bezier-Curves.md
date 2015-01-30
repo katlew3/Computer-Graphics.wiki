@@ -41,3 +41,7 @@ Homework - Wikipedia Page - Bezier Curve
 * as you walk through probability space, take weights that sum to 1
 * attach to it the vertex which is the coefficient / control point
 *  **Formula can be written out into B_P0P1P2P3P4P5(t) = B(t) expression**
+* Take the sum, as i is changing, you get (1-t)^n P0,
+* n choose 0 is 1, 0! = 1
+* n choose 1 is n
+* n choose 2 is 
