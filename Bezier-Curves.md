@@ -20,4 +20,6 @@ Wikipedia Page - Bezier Curve
 * Put them together
 * connect pieces, reuse P3 for the next piece
 * to make them smoothly connected you continue line P2 to next one, have it tangent continuous
-* really really smooth, 1st 3 points > 
+* really really smooth, look at 1st 3 points
+* you can look at shape of control structure to see what type of geometry you're creating
+* caricature of the final mathematics exact curve
