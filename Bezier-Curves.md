@@ -1,6 +1,6 @@
 ###Bezier Curves
 
-Wikipedia Page - Bezier Curve
+Homework - Wikipedia Page - Bezier Curve
 
 * control points, will be numbers * some functions (coefficients)
 * coefficients & control points are the same thing for Bezier form
