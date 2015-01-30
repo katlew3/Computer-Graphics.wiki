@@ -13,7 +13,7 @@ Homework - Wikipedia Page - Bezier Curve
 * you know what tangent is at the endpoint, you need to look at the next 2 endpts
  * But what if I took 3 points what would that tell me?
  * difference of a difference (2nd difference) of points gives you something that looks like a 2nd derivative
- * Curving of the curve, you'd look at the 1st 3 contorl points
+ * Curving of the curve, you'd look at the 1st 3 control points
  * as you outline your curve, those 3 points will give you shape that you're looking for
  * shape = curvature
 
