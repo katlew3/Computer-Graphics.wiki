@@ -28,12 +28,30 @@
 
 #### Martin Review HW 1 A
 * What you had to do in the beginning to get the mapping correct
-```C++
-glm::mat4 ProjectionMatrix = glm::ortho(-4.0f, 4.0f, -3.0f, 3.0f, 0.0f, 100.0f);
-```
-
-and comment out 
+* comment out 
 ```C++
 glm::mat4 ProjectionMatrix = glm::perspective (45.0f, 4.0f / 3.0f, 0.1f, 100.0f);
 ```
+replace
+```C++
+glm::mat4 ProjectionMatrix = glm::ortho(-4.0f, 4.0f, -3.0f, 3.0f, 0.0f, 100.0f);
+```
+* Vertices has 2 arrays w/i struct
 
+```C++
+unsigned short Indices[]
+```
+* for adjusting points
+```C++
+pickingColor[indexCount]
+```
+* encode your color
+* these are all floating points
+
+In Picking.vertexshader
+
+```C++
+vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
+```
+* you have access to gl_VertexID, it's pre-defined
+* only picking red color
