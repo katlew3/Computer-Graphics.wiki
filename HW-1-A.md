@@ -18,3 +18,10 @@
  * you give it the screen coordinates
  * z coordinate doesn't matter, orthogonal projection
  * Otherwise you can extract it, it's called depth value (stored in a depth buffer)
+
+#### Question
+> Why when we look at the color buffer, we only look at the r element
+* we have less than 256 elements
+* put #'s from 0 - 4 (5 pts), those numbers we put as colors
+* If you look at the vertex shader, you set the r component of the (r,g,b,a)
+* It's an abuse of the color channel
