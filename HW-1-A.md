@@ -87,3 +87,20 @@ Project 1 B
 * associate w/ every point a piece of the curve
 * going to follow the outlines
 * these points that you're drawing will be level above Bezier points (big brother - B spline)
+
+##### Sydney's Problem
+* 5th point wasn't being picked
+* in the picking ID array [0/255.0, added a 4/255.0] 
+* recognizes it as 
+
+* Tells you on Friday, you'll have 10 days for Project 1 B
+* Exam in class
+* 3 types of questions
+ * basic mathematics
+ * programming
+ * Bezier Curves 
+ * Friday > test question
+ * no matrice math
+2nd test covers matrix operations
+ * Programming matrices will not be asked
+ 
