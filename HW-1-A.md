@@ -104,3 +104,18 @@ Project 1 B
 2nd test covers matrix operations
  * Programming matrices will not be asked
  
+#### Jorg Notes
+* Univariate Bernstein-Bezier form
+* u - unknown var
+ * you could mult it out & write it out to the power of u
+ * lose all geometric content
+ * A fast way to evaluate a function 
+ * Horner's - powerform to evaluate it efficiently
+  * 3t^2 + 2t + 1
+  * (3t+2)t + 1 
+* Equivalent to Casteljau's algorithm for Bezier form
+
+* Click on applets
+* Bernstein polynomials
+* (1-t) & t
+ *
