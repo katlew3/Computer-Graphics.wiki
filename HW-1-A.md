@@ -58,3 +58,13 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
 * ```vs_vertexColor``` defined as the output from the vertex shader (out)
 
 * it's your input in the fragment shader
+
+* You only needed to modify in the pickingProgram is a shader program
+* it's like a 1 run of the pipeline
+ * points to your shader program
+ * vertices, vertices become primitives, vertices beocme pixels
+ * is there a loop so that you run it once for each of the 4 points
+ * Answer is no
+  * you do this in parallel
+  * each of the processes you get a name/number for the process 
+  * There's 4 parallel threads ( 256 ) threads
