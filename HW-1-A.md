@@ -83,4 +83,7 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
 * You need to modify viewPort 
 * It goes from your xy position back to world space
 * ```viewPort``` specifies the dimensions of your screen
-* 
+Project 1 B
+* associate w/ every point a piece of the curve
+* going to follow the outlines
+* these points that you're drawing will be level above Bezier points (big brother - B spline)
