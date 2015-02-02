@@ -237,3 +237,10 @@ glGlear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
 
 ##### Next to come
 [Picking an openGL hack](http://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/)
+
+##### Question 
+> Why are shaders not compiled together & at the same time as the main graphics (OpenGl program)
+* When you're compiling shader > you need to know what GPU it is (Nvidia)
+* You don't know what GPU you're going to compile on
+* Different GPU's use different assembly code, no common assembly code
+* Compile source code to assembly code for that specific GPU in running
