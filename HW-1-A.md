@@ -82,3 +82,5 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
 * extract vertex coordinates
 * You need to modify viewPort 
 * It goes from your xy position back to world space
+* ```viewPort``` specifies the dimensions of your screen
+* 
