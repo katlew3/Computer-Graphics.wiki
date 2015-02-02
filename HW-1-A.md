@@ -74,6 +74,11 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
 * the threads know their ID
 * execute the lines of code
 
-* glUniform1fv > send uniform information to your buffer
+* ```glUniform1fv``` > send uniform information to your buffer
 * you extract your x pos & y pos given your cursor position
-* take into a account 
+* take into a account ```glReadPixels```
+
+* set direction towards orthogonal
+* extract vertex coordinates
+* You need to modify viewPort 
+* It goes from your xy position back to world space
