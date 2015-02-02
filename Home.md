@@ -5,4 +5,4 @@ Welcome to the Computer-Graphics wiki!
 2. [[Bezier Curves|Bezier Curves]]
 ---
 ### HW
-* [[HW 1 A| HW1A]]
+* [[HW 1 A| HW 1 A]]
