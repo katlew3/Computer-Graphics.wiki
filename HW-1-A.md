@@ -25,3 +25,6 @@
 * put #'s from 0 - 4 (5 pts), those numbers we put as colors
 * If you look at the vertex shader, you set the r component of the (r,g,b,a)
 * It's an abuse of the color channel
+
+#### Question
+> 
