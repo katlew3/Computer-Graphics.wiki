@@ -55,3 +55,6 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
 ```
 * you have access to gl_VertexID, it's pre-defined
 * only picking red color
+* ```vs_vertexColor``` defined as the output from the vertex shader (out)
+
+* it's your input in the fragment shader
