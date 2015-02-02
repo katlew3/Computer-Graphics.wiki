@@ -9,6 +9,7 @@
  * Reading back the color
  * Draw once for picking, draw once for visual
  * by changing the mouse change the world coordinates
+```glm::unProject(glm::vec3(x, y, 0.0), ModelMatrix, ProjectionMatrix, Viewport)```
 * unProject > 
  * since the system already knows what your MVP (Model View Projection), if you reverse it
  * you give it the screen coordinates
