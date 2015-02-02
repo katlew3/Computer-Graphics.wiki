@@ -68,3 +68,12 @@ vs_vertexColor = vec4(PickingColorArray[gl_VertexID]
   * you do this in parallel
   * each of the processes you get a name/number for the process 
   * There's 4 parallel threads ( 256 ) threads
+* Fill in buffer w/ data, span GPU 
+* Contents of the vertex shader is what 1 of the treads executes, therefore there's no for loop
+* b/c it's done for every one of the threads
+* the threads know their ID
+* execute the lines of code
+
+* glUniform1fv > send uniform information to your buffer
+* you extract your x pos & y pos given your cursor position
+* take into a account 
