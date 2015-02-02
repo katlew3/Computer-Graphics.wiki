@@ -118,4 +118,15 @@ Project 1 B
 * Click on applets
 * Bernstein polynomials
 * (1-t) & t
- *
+* b _ n-i, i
+ * drawn in applet
+ * 3 functions that cover all quadratics
+ * mapping from R to R
+ * take a combination of these functions w/ weights
+ * coefficients * scalar functons > c_n-i, i
+ * coefficients live in 2 space / 3 Space
+ * could be colored points on a screen
+ * if they're on the screen you see x & y
+ * because this now has an x & y coordinate * scalar value function
+ * sum all of these together
+  * map from R to R2 
