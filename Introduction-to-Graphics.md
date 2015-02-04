@@ -50,3 +50,12 @@ a | to | b
 triangles | > | pixels
 
 * pt on screen has max intensity
+* pixel system - grid
+ * color smears out
+ * 3 vertices that are red
+ * avg all the values out
+ * whole triangle becomes red
+
+---
+
+#### Modern Graphics Architecture
