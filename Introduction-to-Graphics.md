@@ -62,10 +62,10 @@ triangles | > | pixels
 #### Modern Graphics Architecture
 _*Italics - Buffer / Texture_
 
-Input / User Interface
-_Vertex Processing_ - Transformations
-_Geometry Setup_ - Connectivity (facets)
-Occlusion Culling - clipping, projection, & culling
-Rasterization - create fragments spanning vertices
-_Fragment Processor_ - Color & Depth Determination
-_Render to Buffer_
+1. Input / User Interface
+1. _Vertex Processing_ - Transformations
+1. _Geometry Setup_ - Connectivity (facets)
+1. Occlusion Culling - clipping, projection, & culling
+1. Rasterization - create fragments spanning vertices
+1. _Fragment Processor_ - Color & Depth Determination
+1. _Render to Buffer_
