@@ -104,4 +104,7 @@ triangles | > | pixels
 ---
 
 ####Rendering
-* 
+* Lighting based on ray tracing (particle) or radiosity (wave)
+* Reflection & Refraction
+* OpenGL lighting requires that 3 main components be specified : specular, diffuse & ambient for both material & light source
+ * _light emitted from source, hits iobjects, and is detected by the 'camera'_
