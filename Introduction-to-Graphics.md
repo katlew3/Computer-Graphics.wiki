@@ -20,7 +20,8 @@ a. Vertex Stage - Discretization
 
 <dl>
 <dt> Discretization
-<dd> Take some points out of all of these points & connect them
+<dd>- Take some points out of all of these points & connect them
+<br>- Pts to vertices
 </dl>
 
 * location & connectivity
@@ -60,3 +61,11 @@ triangles | > | pixels
 
 #### Modern Graphics Architecture
 _*Italics - Buffer / Texture_
+
+Input / User Interface
+_Vertex Processing_ - Transformations
+_Geometry Setup_ - Connectivity (facets)
+Occlusion Culling - clipping, projection, & culling
+Rasterization - create fragments spanning vertices
+_Fragment Processor_ - Color & Depth Determination
+_Render to Buffer_
