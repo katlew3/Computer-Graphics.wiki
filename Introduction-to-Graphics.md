@@ -1,6 +1,7 @@
 ##### The Graphics Pipeline (representation hierarchy)
 
 a. Vertex Stage - Discretization
+
 1. Designer's mental image R^3, nonlinear space
 1. Sample piecewise linear - object space
 1. Apply transformations - world space (3 deg rotation / translation)
