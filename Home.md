@@ -2,7 +2,8 @@ Welcome to the Computer-Graphics wiki!
 
 # Table of Contents
 1. [[OpenGL Introduction|OpenGL Introduction]]
-2. [[Bezier Curves|Bezier Curves]]
+1. [[Introduction to Graphics|Introduction to Graphics]]
+1. [[Bezier Curves|Bezier Curves]]
 
 ---
 ### HW
