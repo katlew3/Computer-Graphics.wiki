@@ -94,3 +94,9 @@ triangles | > | pixels
  * display faster than buffer
  * give 1 to display engine, use other to store 
   * swap them
+
+> OpenGL (DX10) Pipeline explanation in _The Red Book_ 
+> Parallel concept of data flow in animation : 
+>> generators create objects & filters modify them
+> > create scene
+> > break up by filtering until you have the output
