@@ -31,3 +31,21 @@ a. Vertex Stage - Discretization
   * texture coordinate
 * input - vertex info
  * connectivity info
+
+---
+
+b. pixel stage - quantize
+
+1. Assign pixels N^2, rasterized
+1. Display pixels on monitor N^2, window placement
+1. ... **Rasterized** Scene in 2D coordinates (fragment processor)
+
+* regain color
+* rasterizing - put into 2D array pixels
+ * quantize
+* take graphics window, grab environment
+
+a | to | b
+triangles | > | pixels
+
+* pt on screen has max intensity
