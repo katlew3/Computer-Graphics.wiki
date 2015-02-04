@@ -97,6 +97,6 @@ triangles | > | pixels
 
 > OpenGL (DX10) Pipeline explanation in _The Red Book_ 
 > Parallel concept of data flow in animation : 
->> generators create objects & filters modify them
-> > create scene
+>> generators create objects & filters modify them <br>
+> > create scene <br>
 > > break up by filtering until you have the output
