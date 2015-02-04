@@ -63,9 +63,10 @@ triangles | > | pixels
 **Italics - Buffer / Texture**
 
 1. Input / User Interface
-1. **Vertex Processin** - Transformations
+1. **Vertex Processing** - Transformations
 1. **Geometry Setup** - Connectivity (facets)
 1. Occlusion Culling - clipping, projection, & culling
 1. Rasterization - create fragments spanning vertices
 1. **Fragment Processor** - Color & Depth Determination
 1. **Render to Buffer**
+
