@@ -46,6 +46,7 @@ b. pixel stage - quantize
 * take graphics window, grab environment
 
 a | to | b
+---|---|---
 triangles | > | pixels
 
 * pt on screen has max intensity
