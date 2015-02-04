@@ -100,3 +100,8 @@ triangles | > | pixels
 >> - generators create objects & filters modify them <br>
 > > - create scene <br>
 > > - break up by filtering until you have the output
+
+---
+
+####Rendering
+* 
