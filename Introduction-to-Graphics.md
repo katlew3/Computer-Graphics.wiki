@@ -59,3 +59,4 @@ triangles | > | pixels
 ---
 
 #### Modern Graphics Architecture
+_*Italics - Buffer / Texture_
