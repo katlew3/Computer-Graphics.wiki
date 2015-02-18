@@ -11,5 +11,7 @@
 
 * icosa - hedron = 20
  * has 12 vertices, will be the dual of the dodeca
-* dodeca = 12
----
+ * close as possible to a sphere
+* dodeca - hedron  = 12
+
+* hexagons do not give you curvature
