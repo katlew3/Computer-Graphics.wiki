@@ -6,6 +6,7 @@ Welcome to the Computer-Graphics wiki!
 1. [[Bezier Curves|Bezier Curves]]
 1. [[2.4.2015|2.4.2015]]
 1. [[Geometric Objects|Geometric Objects]]
+
 ---
 ### HW
 * [[HW 1 A| HW 1 A]]
