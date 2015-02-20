@@ -69,3 +69,6 @@
  * polynomial in 2 variables in degree 2 left hand side of cartesian coordinates equation
 * (Dimension of # of variables + the degree) choose dimension
 * (Dimension + degree)! / ( (dim)! (deg)! )
+* ***Describe conics as the 0 set of polynomials***
+* Quadratic polynomial in 3 variables degree 2 - how many terms? 
+ * 10 (5 choose 3)
