@@ -55,4 +55,17 @@
 
 > Parametric 
 
-* cos (theta)
+* Quadric Surfaces
+* when you 1st do the little brothers, you remember the conic sections
+* double cone stuck to gether
+* conics by slicing
+* right straight through the center, you get an X
+* Go to a cone in a 4th dimension, cut in a 3D plane
+* switch from geometric view to algebraic view
+* quadratic equation that said = 0
+* [[Wiki Conic Section | http://en.wikipedia.org/wiki/Conic_section]]
+ * Cartesian Coordinates
+ * quadratic polynomial in power form > 
+ * polynomial in 2 variables in degree 2 left hand side of cartesian coordinates equation
+* (Dimension of # of variables + the degree) choose dimension
+* (Dimension + degree)! / ( (dim)! (deg)! )
