@@ -72,3 +72,7 @@
 * ***Describe conics as the 0 set of polynomials***
 * Quadratic polynomial in 3 variables degree 2 - how many terms? 
  * 10 (5 choose 3)
+* [[Quadric | http://en.wikipedia.org/wiki/Quadric]]
+* Problem - imaginary #'s w/ quadratic polynomials
+ * x^2 + 1 = 0
+ * 
