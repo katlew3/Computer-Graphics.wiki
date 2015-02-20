@@ -32,4 +32,27 @@
 * that's the same thing, whether your camera is moving from a different direction or whether your object has turned
 * if you have just 1 object in the scene you can't tell
 * inverse operation of the camera is the same thing as moving the camera
+
+* There's the base triangle, equilateral triangle, you intersect on top or bottom
+* gives you a square root or something
+
+### Alternative way
+* take your red pen
+* mark 1 vertex red
+* then you go to neighbor vertex, but mark its neighbor red
+* do the same thing in each direction
+* these 4 points form a tetrahedron
+ * a regular tetrahedron
+ * connect them
+ * points are 2 * a part of them
+* give me coordinates of the tetrahedron?
+
+##### Sphere
+* either take 
+* sphere implicit
+ * {x^2 + y^2 + z^2 - 1 = 0}
+* This { x^2 + y^2 + z^2 } it's just a polynomial in 3 variables
+
+> Parametric 
+
 * 
