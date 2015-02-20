@@ -55,4 +55,4 @@
 
 > Parametric 
 
-* 
+* cos (theta)
