@@ -26,3 +26,10 @@
 * How do you show that you're changing 
  * black far away
  * white is closer
+* we're just going to do 2 of these views (I, II coordinate)
+* show the object twice in 1 window
+* instead of gong w/ the model view of the different direction, rotate the object
+* that's the same thing, whether your camera is moving from a different direction or whether your object has turned
+* if you have just 1 object in the scene you can't tell
+* inverse operation of the camera is the same thing as moving the camera
+* 
