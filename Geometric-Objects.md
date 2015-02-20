@@ -15,3 +15,14 @@
 * dodeca - hedron  = 12
 
 * hexagons do not give you curvature
+
+#### Project 1C
+* push a button, 
+* move it in +-z direction, but on screen nothing happens because your in the orthogonal view
+* if you have a perspective world, it will be looking like this
+* If you move in orthogonal direction it will just stay where it is
+* Change the z coordinate of your points
+* then re evaluate, change the x,y,&z
+* How do you show that you're changing 
+ * black far away
+ * white is closer
