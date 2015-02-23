@@ -46,3 +46,10 @@
 ##### Quadric  
 * 5 choose 3, 10 different entries
 * end up w/ 10 terms, 4D conic cuts
+
+##### Shortcomings of Affine Space for Graphics
+* rational function - polynomial / polynomial
+* P_i - maps it into 2 entries (R2) etc. etc.
+* w_i - scalar values
+* Modeling conics
+ * express all conics in Bezier form, as long as you make it rational
