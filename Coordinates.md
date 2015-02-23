@@ -12,8 +12,9 @@
 * White - (1,1,1)
 
 * Take color cube and look along its diagonal
-* 
-
+* xyz coordinates to polar coordinates - hue circle
+* going into black board - intensity > black to white
+* Saturation, 
 ## Affine Space
 * points & vectors, they're 2 different object
 * Graphics - vertex > corner of polygon
