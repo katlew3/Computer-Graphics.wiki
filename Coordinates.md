@@ -33,7 +33,7 @@
 * Dealing w/ vector valued objects & points, 
 * let's look at all points that satisfy this equation, dot product of [n n n n] * pt = 0
 * 4 tuples are good for you 
-##### Conic 
+#####Conic 
 * NEED TO LOOK AT WIKI PAGE
 * multiply left and from the right, it would have 9 terms, quadratic polynomial x,y
 * how many terms does a quadratic polynomial w/ 
