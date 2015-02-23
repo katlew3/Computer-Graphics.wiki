@@ -1,3 +1,19 @@
+# Coordinate Spaces
+* 2 types of coordinates
+ * xyz
+ * polynomials of bernstein bezier form
+  * this much of 1st polynomial
+  * this much of 2nd polynomial
+
+* Taking your standard rgb cube
+* looking at it as a cube in 3 space
+* entry that you specify as color 
+ * 4 tuple in color space - (1,0,0,1)
+* White - (1,1,1)
+
+* Take color cube and look along its diagonal
+* 
+
 ## Affine Space
 * points & vectors, they're 2 different object
 * Graphics - vertex > corner of polygon
@@ -53,3 +69,4 @@
 * w_i - scalar values
 * Modeling conics
  * express all conics in Bezier form, as long as you make it rational
+
