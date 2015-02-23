@@ -1,10 +1,9 @@
-###### Affine Space
+##Affine Space
 * points & vectors, they're 2 different object
 * Graphics - vertex > corner of polygon
  * Vertex has location or position, and it has other properties attributes such as texture coordinates / normal associated w/ it
 
 * 4 tuple of x,y,z,w - homogenous 
-
 * Affine space - super set of the purely euclidean space
 * Affine space - points - location, vectors - direction (difference between points)
 * If I take a linear combination of vectors, 
@@ -14,11 +13,11 @@
 * stays a point if the last entry stays 1
 * Can you add a vector to a pt > you get a point
 
-Translation
+#####Translation
 * Here's your typical object, what happens to a point when you apply the matrix, it becomes a point again
 * x,y,z get an extra t
 
-Rotate
+#####Rotate
 * If it has 1 on diagonal you know what axis you're rotating about
 * How do you rotate about the x axis? 
  * put a 1 into upper left hand corner, do something else w/ cos & sin
