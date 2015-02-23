@@ -92,3 +92,4 @@
 * Yellow dot move around 
 * if you have something as nice as spline curves, you can have a camera that moves along in 3 space or an object that follows a race tract
 * The dot has the advantage that you don't have to worry about front face
+* We just worked on models
