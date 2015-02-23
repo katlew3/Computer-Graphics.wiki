@@ -89,3 +89,6 @@
  * Rotate it -90 around the y axis
 * Does it matter if we first rotate & translate, it does matter.
 * PVMv
+* Yellow dot move around 
+* if you have something as nice as spline curves, you can have a camera that moves along in 3 space or an object that follows a race tract
+* The dot has the advantage that you don't have to worry about front face
