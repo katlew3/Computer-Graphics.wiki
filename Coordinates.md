@@ -40,4 +40,9 @@ Rotate
 * how many terms does a quadratic polynomial w/ 
 * quadratic degree 2, x,y, - 6
 * If you multiply this out, you get xy, yx term
-* 
+* Q - Quadratic
+* L - linear
+
+##### Quadric  
+* 5 choose 3, 10 different entries
+* end up w/ 10 terms, 4D conic cuts
