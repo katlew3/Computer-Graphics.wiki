@@ -75,4 +75,17 @@
 * [[Quadric | http://en.wikipedia.org/wiki/Quadric]]
 * Problem - imaginary #'s w/ quadratic polynomials
  * x^2 + 1 = 0
- * 
+
+######Task 2
+* Translate & Change Projection Matrix 
+* If you change it for view matrix it will change it for both
+* Matrix is called - product of MVP (model view projection) - wrong name b/c it should really be called PVM - way it's modeled for mathematics
+* Mathematics you execute going from right side to left side
+* MVP - applies M, then apply V, then apply P
+* Beware that MVP really gets executed by M, V, P
+* If we don't want to diddle w/ view matrix we do Model Matrix
+* Projection Matrix - want to leave it as just the identity w/ 0 put into the z column row / orthogonal matrix 
+* Model Matrix 
+ * Rotate it -90 around the y axis
+* Does it matter if we first rotate & translate, it does matter.
+* 
