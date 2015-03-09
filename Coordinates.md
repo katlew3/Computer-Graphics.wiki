@@ -98,3 +98,35 @@
   * you have an angle of opening, every point that lies on the line through the origin will be appearing in the same pixel
  * view Plane is nonsense
  * everything inside the open box & nothing else, clipped, sort them by depth (z) some things will not be visible b/c they're occluded by other objects
+
+* perspective scaling w/ respect to z
+* multiply matrix * the point
+* then you do triple bar > equal to 
+* normalize, divide everything by (z/d)
+* d - distance in this formula
+* if you push your front plane further out, towards the object
+* front plane gets closer to object, your object increases in size
+* pull front plane farther away, object gets smaller
+
+###### Shortcomings
+* homogeneous space - 3 entries, you're in homogeneous 2 space, you need that extra one to make it homogeneous
+* They lie on the same line through the origin
+* normalize them - get the same top 2 entries
+* Working in projective space - we carry around an extra entry, 
+ * 0 for a vector 
+ * 1 for a pt
+* careful - addition doesn't work
+* 1 full tuple have another full tuple add them together it won't work
+* They are equivalent you must normalize first
+* last bullet
+ * when you take combination of b_i functions (bezier)
+ * make them weights, what you're forming is a convex combo of points
+ * need to be careful with adding such 4 points
+* deal w/ BB form - 
+
+Is it a circle? 
+* It's not a circle 
+* 2 points w/ different radius
+* circle has the same distance from the center
+* even the limit in task 1 will not be a circle
+* Task 1 will be degree b-spline curve
