@@ -71,3 +71,25 @@
 * Modeling conics
  * express all conics in Bezier form, as long as you make it rational
 
+#####
+* CPU - matrix glm
+* GPU - built in on shader GPU
+* data - take level set where the function that lives on the whole space takes on a certain value
+* Quadrics are implicitly represented, set to 0
+* Bernstein Bezier - add control points b/c they're always weighted with control points that add up to 1
+* Couldn't represent Projections
+
+##### Projective Space, Homogenous Coordinates
+* get 1 more coord, don't really care whether it's 0 or 1, when one o these entries is 0
+* when you normalize you divide by the last entry, dividing by 0 goes to infinity
+ * Blue > additional info
+
+### Perspective Scaling
+* 1/k in the 16th entry of our matrix, gives us a scaling by k, inverse operation
+* Frustum, Clipping
+ * we have the world coordinates and we want to move it to your favorite coordinates
+ * squeeze the whole world into it
+ * if you're original box was really a box, if it was originally a width of delta x, your world went from - 10 to + 10, and you want to squeeze it so it goes from -1 to + 1, you need to divide by the x component, scale it by 1/10
+ * 4th column in glFrustum
+ * shift whole thing to center so center = 0
+ 
