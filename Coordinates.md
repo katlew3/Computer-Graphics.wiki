@@ -130,3 +130,11 @@ Is it a circle?
 * circle has the same distance from the center
 * even the limit in task 1 will not be a circle
 * Task 1 will be degree b-spline curve
+
+HW 2
+* separate geometry from connectivity
+* 8 vertices
+* unit cube
+
+* 4 - 1 face that has 4 vertices, called 0, 1, 3, 2
+* how you enumerate - counter clockwise from the outside
