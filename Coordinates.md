@@ -92,4 +92,9 @@
  * if you're original box was really a box, if it was originally a width of delta x, your world went from - 10 to + 10, and you want to squeeze it so it goes from -1 to + 1, you need to divide by the x component, scale it by 1/10
  * 4th column in glFrustum
  * shift whole thing to center so center = 0
- 
+* glPerspective - things that are farther away get smaller
+ * AKA non uniform for shortening
+  * instead of the standard box, we describe a box by looking in -z direction
+  * you have an angle of opening, every point that lies on the line through the origin will be appearing in the same pixel
+ * view Plane is nonsense
+ * everything inside the open box & nothing else, clipped, sort them by depth (z) some things will not be visible b/c they're occluded by other objects
