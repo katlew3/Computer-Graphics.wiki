@@ -1,0 +1,12 @@
+* Half Edge
+
+#### Robot
+* code - typedef
+* transformation matrix for that branch that transforms the arm
+* then there's the geometry, extruded cube from your obj file
+* go depth first traversal
+* walk through whole graph
+* have on top the matrix to apply everything below
+* get into the torso mode, walk into the arm node, and so your matrix gets accumulated from the torso to the arm
+* multiplied onto each other from the left, and the combination matrix gets applied at the bottom
+
