@@ -12,3 +12,15 @@
 
 * when you specify the object you attach the matrix to
 * PVM > system state, as you drop an object into it, it will have that transformation
+
+* 4 tuples
+* 4 diff vertices in a row
+* x,y,z,w
+ * w - when you normalize homogenous coord > 3D coordinates
+  * normalize - project into screen coordinates
+* another 4 tuple 
+ * rgba
+
+* CUDA - compute unified device architecture
+
+> More 4 tuples
