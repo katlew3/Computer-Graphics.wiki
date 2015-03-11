@@ -10,3 +10,5 @@
 * get into the torso mode, walk into the arm node, and so your matrix gets accumulated from the torso to the arm
 * multiplied onto each other from the left, and the combination matrix gets applied at the bottom
 
+* when you specify the object you attach the matrix to
+* PVM > system state, as you drop an object into it, it will have that transformation
