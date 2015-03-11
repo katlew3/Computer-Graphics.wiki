@@ -24,3 +24,6 @@
 * CUDA - compute unified device architecture
 
 > More 4 tuples
+
+#### Barycentric
+* 
