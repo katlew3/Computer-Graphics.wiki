@@ -1,3 +1,12 @@
+###Hierarchical Graphics
+* haptic { {vec3 translate} , {rotate} }
+* depth first search traversal apply matrices from root > child ... go to sibling
+* rotate(matrix, rotational angle, axis you're rotating about vec3(0,1,0))
+* scale(matrix, 2);
+* translate(matrix, translation vec3)
+
+
+
 * Half Edge
 
 #### Robot
