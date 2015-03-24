@@ -42,3 +42,8 @@ Gouraud shading extends the concept of interpolated shading applied to individua
 The next step in Gouraud shading is to find 'vertex intensities' by using the vertex normals with any desired illumination model. Finally, each polygon is shaded by linear interpolation of vertex intensities along each edge and then between edges along each scan line (Fig. 16.19) in the same way that we describe interpolating z values in Section 15.4. The term 'Gouraud shading' is often generalized to refer to intensity interpolation shading of even a single polygon in isolation, or to the interpolation of arbitrary colors associated with polygon vertices {as is the case in computer games}.
 
 The interpolation along edges can easily be integrated with the scan-line visible-surface algorithm of section 15.6. With each edge, we store for each color component {red, green and blue} the starting intensity and the change of intensity for each unit change in y. A visible span on a scan line is filled in by interpolating the intensity values of the two edges bounding the span. As in all linear-interpolation algorithms, a difference equation may be used for increased efficiency.
+
+#### Problems w/ Gouraud Shading
+* Specular reflection - highlight falls off w/ cos^n(alpha)
+* gouraud shading linear interpolates - makes highlight too big
+* gouraud shading may well miss a highlight that occurs in the middle of the face
