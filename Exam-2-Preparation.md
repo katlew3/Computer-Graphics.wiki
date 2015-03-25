@@ -60,4 +60,18 @@ vec4 myTransformedVector = myModelMatrix * myOriginalVector;
 * Model Space - vertices defined relatively to center of model
 * World Space - vertices defined to center of the world
 ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/M.png)
-#### Projection Matrix
+
+#### View Matrix
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/model_to_world_to_camera.png)
+*  initially your camera is at the origin of the World Space
+* In order to move the world
+> Example - move your camera of 3 units to the right (+X). 
+This is equivalent to moving your whole world 3 units to the LEFT (-X)
+
+```C
+mat4 CameraMatrix = lookAt(
+    cameraPosition, // the position of your camera, in world space
+    cameraTarget,   // where you want to look at, in world space (origin)
+    upVector        // vec3(0,1,0)
+);
+```
