@@ -28,4 +28,15 @@ vec4 transformedVector = myMatrix * myVector;
 mat4 myMatrix = translate(10.0f, 0.0f, 0.0f);
 vec4 myVector(10.0f, 10.0f, 10.0f, 0.0f);
 vec4 transformedVector = myMatrix * myVector; // guess the result
+
+/* Scale */
+mat4 myScalingMatrix = scale(2.0f, 2.0f ,2.0f);
+
+/* Rotate */
+vec3 myRotationAxis( ??, ??, ??);
+rotate( angle_in_degrees, myRotationAxis );
+
+/* Transform */
+TransformedVector = TranslationMatrix * RotationMatrix * ScaleMatrix * OriginalVector;
 ```
+* performs the scaling FIRST, and THEN the rotation, and THEN the translation. 
