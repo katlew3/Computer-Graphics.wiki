@@ -10,4 +10,4 @@ if(w == 0)
 ```
 
 * Matrix * Vertex = Transformed Vertex
-![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/MatrixXVect-300x71.gif) 
+* ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/MatrixXVect-300x71.gif) 
