@@ -19,7 +19,9 @@ vec4 myVector;
 vec4 transformedVector = myMatrix * myVector;
 ```
 
-* Example of translation <br>
+* Example of translation
+* translate the vector (10,10,10,1) of 10 units in the X direction
+
 ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/translationExamplePosition1.png)
 
 ```C
