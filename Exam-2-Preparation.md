@@ -95,3 +95,21 @@ mat4 projectionMatrix = perspective(
 /* Model View Projection Matrix */
 mat4 MVPmatrix = projection * view * model;
 ```
+
+#### Putting it all together
+* Generate MVP Matrix - 1 for each model
+```C
+/* Projection matrix : 45° Field of View, 4:3 ratio, display range : 0.1 unit <-> 100 units */
+mat4 Projection = perspective(45.0f, 4.0f / 3.0f, 0.1f, 100.0f);
+
+/* Camera matrix */
+mat4 View = lookAt(
+    gvec3(4,3,3), // Camera is at (4,3,3), in World Space
+    vec3(0,0,0), // and looks at the origin
+    vec3(0,1,0)  // Head is up );
+
+/* Model matrix : an identity matrix (model will be at the origin), Changes for each model !*/
+mat4 Model = mat4(1.0f);  
+
+mat4 MVP = Projection * View * Model; 
+```
