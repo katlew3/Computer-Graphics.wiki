@@ -18,3 +18,12 @@ vec4 myVector;
 /* fill myMatrix and myVector somehow */
 vec4 transformedVector = myMatrix * myVector;
 ```
+
+* Example of translation
+* ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/translationExamplePosition1.png)
+
+```C
+mat4 myMatrix = translate(10.0f, 0.0f, 0.0f);
+vec4 myVector(10.0f, 10.0f, 10.0f, 0.0f);
+vec4 transformedVector = myMatrix * myVector; // guess the result
+```
