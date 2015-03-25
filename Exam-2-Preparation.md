@@ -48,3 +48,16 @@ TransformedVector = TranslationMatrix * RotationMatrix * ScaleMatrix * OriginalV
 mat4 myModelMatrix = myTranslationMatrix * myRotationMatrix * myScaleMatrix;
 vec4 myTransformedVector = myModelMatrix * myOriginalVector;
 ```
+
+### Model View Projection Matrices
+####Model Matrix
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/model.png)
+* vertices defined relative to object's center
+* Move this model
+ * apply this matrix to all your vertices at each frame (in GLSL, not in C++!) and everything moves
+
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/model_to_world.png)
+* Model Space - vertices defined relatively to center of model
+* World Space - vertices defined to center of the world
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/M.png)
+#### Projection Matrix
