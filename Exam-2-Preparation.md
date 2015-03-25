@@ -39,4 +39,12 @@ rotate( angle_in_degrees, myRotationAxis );
 /* Transform */
 TransformedVector = TranslationMatrix * RotationMatrix * ScaleMatrix * OriginalVector;
 ```
-* performs the scaling FIRST, and THEN the rotation, and THEN the translation. 
+* performs 
+1. scaling 
+2. rotation
+3. translation
+
+```C
+mat4 myModelMatrix = myTranslationMatrix * myRotationMatrix * myScaleMatrix;
+vec4 myTransformedVector = myModelMatrix * myOriginalVector;
+```
