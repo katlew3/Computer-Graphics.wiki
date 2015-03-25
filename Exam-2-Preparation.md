@@ -104,7 +104,7 @@ mat4 Projection = perspective(45.0f, 4.0f / 3.0f, 0.1f, 100.0f);
 
 /* Camera matrix */
 mat4 View = lookAt(
-    gvec3(4,3,3), // Camera is at (4,3,3), in World Space
+    vec3(4,3,3), // Camera is at (4,3,3), in World Space
     vec3(0,0,0), // and looks at the origin
     vec3(0,1,0)  // Head is up );
 
@@ -112,4 +112,25 @@ mat4 View = lookAt(
 mat4 Model = mat4(1.0f);  
 
 mat4 MVP = Projection * View * Model; 
+```
+##### Give it to GLSL
+```C
+/* Get a handle for our "MVP" uniform. Only at initialization time. */
+GLuint MatrixID = glGetUniformLocation(programID, "MVP");
+ 
+/* Send our transformation to the currently bound shader in the "MVP" uniform
+ * For each model you render, since the MVP will be different (at least the M part) */
+glUniformMatrix4fv(MatrixID, 1, GL_FALSE, &MVP[0][0]);
+```
+
+##### Use it in GLSL to transform our vertices
+```C
+in vec3 vertexPosition_modelspace;
+uniform mat4 MVP;
+ 
+void main(){
+    // Output position of the vertex, in clip space : MVP * position
+    vec4 v = vec4(vertexPosition_modelspace,1); // Transform an homogeneous 4D vector, remember ?
+    gl_Position = MVP * v;
+}
 ```
