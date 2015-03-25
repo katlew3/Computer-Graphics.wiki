@@ -8,3 +8,6 @@ if(w == 1)
 if(w == 0) 
   vector (x,y,z,0) is a direction
 ```
+
+* Matrix * Vertex = Transformed Vertex
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/MatrixXVect-300x71.gif) 
