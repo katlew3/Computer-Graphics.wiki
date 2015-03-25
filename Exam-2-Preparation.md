@@ -9,8 +9,8 @@ if(w == 0)
   vector (x,y,z,0) is a direction
 ```
 
-* Matrix * Vertex = Transformed Vertex
-* ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/MatrixXVect-300x71.gif) 
+* Matrix * Vertex = Transformed Vertex <br>
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/MatrixXVect-300x71.gif) 
 
 ```C
 mat4 myMatrix;
@@ -19,8 +19,8 @@ vec4 myVector;
 vec4 transformedVector = myMatrix * myVector;
 ```
 
-* Example of translation
-* ![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/translationExamplePosition1.png)
+* Example of translation <br>
+![](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/translationExamplePosition1.png)
 
 ```C
 mat4 myMatrix = translate(10.0f, 0.0f, 0.0f);
