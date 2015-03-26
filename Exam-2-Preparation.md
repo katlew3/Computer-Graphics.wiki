@@ -135,3 +135,9 @@ void main(){
     gl_Position = MVP * v;
 }
 ```
+
+* Frustum = xMax - xMin
+* glFrustum(xmin, xmax, ymin, ymax, near, far)
+* viewing frustum (rect box) to [-1,1] ^ 3
+* pt between xmin to xmax mapped to interval [-1,1]
+* -(xMax + xmin) / delta X = 1
