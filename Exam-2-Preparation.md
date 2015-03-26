@@ -150,7 +150,7 @@ void main(){
 * View frustum culling is the process of removing objects that lie completely outside the viewing frustum from the rendering process.
 * Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
 
-![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/525px-ViewFrustum.svg.png)
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/220px-ViewFrustum.svg.png)
 
 ##### OFF objects
 | 4 vertices | 4 faces (normals)
