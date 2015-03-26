@@ -177,16 +177,18 @@ void main(){
 > * planar graph to walk through at a vertex you can walk to your neighbor
 
 #### Collision Detection Bounding Box
-* hierarchy
 ##### Axis Aligned Bounding Box
+
 ![](http://www.gamasutra.com/features/20000203/lander_figure_01.gif)
 ![](http://www.gamasutra.com/features/20000203/lander_figure_02.gif)
+
 * yMax - yMin
 * Problem : AABBs need to be recreated every time the object changes orientation. 
  * every vertex must be transformed by the object’s matrix and the minimum and maximum extents must be calculated.
 ##### Object Oriented Bounding Box
 * find axis, use axis to create bounding box
 * Principle component analysis
+
 ![](http://www.gamasutra.com/features/20000203/lander_figure_03.gif)
 ![](https://hewjunwei.files.wordpress.com/2013/01/260113_pointswithobb.png)
 
