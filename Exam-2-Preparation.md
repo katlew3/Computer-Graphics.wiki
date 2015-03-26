@@ -31,6 +31,63 @@
 </tr>
 </tbody></table>
 
+***
+<table class="wikitable sortable jquery-tablesorter">
+<thead><tr>
+<th colspan="2" class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Polyhedron</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Vertex_(geometry)" title="Vertex (geometry)">Vertices</a></th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Edge_(geometry)" title="Edge (geometry)">Edges</a></th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Face_(geometry)" title="Face (geometry)">Faces</a></th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Schl%C3%A4fli_symbol" title="Schläfli symbol">Schläfli symbol</a></th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Vertex_configuration" title="Vertex configuration">Vertex config.</a></th>
+</tr></thead><tbody>
+<tr align="center">
+<td><a href="/wiki/Tetrahedron" title="Tetrahedron">tetrahedron</a></td>
+<td><a href="/wiki/File:Tetrahedron.svg" class="image" title="Tetrahedron"><img alt="Tetrahedron" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/50px-Tetrahedron.svg.png" width="50" height="47" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/75px-Tetrahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/100px-Tetrahedron.svg.png 2x" data-file-width="570" data-file-height="540"></a></td>
+<td>4</td>
+<td>6</td>
+<td>4</td>
+<td>{3, 3}</td>
+<td>3.3.3</td>
+</tr>
+<tr align="center">
+<td><a href="/wiki/Hexahedron" title="Hexahedron">hexahedron</a><br>
+(<a href="/wiki/Cube" title="Cube">cube</a>)</td>
+<td><a href="/wiki/File:Hexahedron.svg" class="image" title="Hexahedron (cube)"><img alt="Hexahedron (cube)" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/50px-Hexahedron.svg.png" width="50" height="56" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/75px-Hexahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/100px-Hexahedron.svg.png 2x" data-file-width="540" data-file-height="600"></a></td>
+<td>8</td>
+<td>12</td>
+<td>6</td>
+<td>{4, 3}</td>
+<td>4.4.4</td>
+</tr>
+<tr align="center">
+<td><a href="/wiki/Octahedron" title="Octahedron">octahedron</a></td>
+<td><a href="/wiki/File:Octahedron.svg" class="image" title="Octahedron"><img alt="Octahedron" src="http://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/50px-Octahedron.svg.png" width="50" height="50" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/75px-Octahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/100px-Octahedron.svg.png 2x" data-file-width="840" data-file-height="832"></a></td>
+<td>6</td>
+<td>12</td>
+<td>8</td>
+<td>{3, 4}</td>
+<td>3.3.3.3</td>
+</tr>
+<tr align="center">
+<td><a href="/wiki/Dodecahedron" title="Dodecahedron">dodecahedron</a></td>
+<td><a href="/wiki/File:Dodecahedron.svg" class="image" title="Dodecahedron"><img alt="Dodecahedron" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/50px-Dodecahedron.svg.png" width="50" height="50" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/75px-Dodecahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/100px-Dodecahedron.svg.png 2x" data-file-width="300" data-file-height="300"></a></td>
+<td>20</td>
+<td>30</td>
+<td>12</td>
+<td>{5, 3}</td>
+<td>5.5.5</td>
+</tr>
+<tr align="center">
+<td><a href="/wiki/Icosahedron" title="Icosahedron">icosahedron</a></td>
+<td><a href="/wiki/File:Icosahedron.svg" class="image" title="Icosahedron"><img alt="Icosahedron" src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/50px-Icosahedron.svg.png" width="50" height="48" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/75px-Icosahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/100px-Icosahedron.svg.png 2x" data-file-width="385" data-file-height="370"></a></td>
+<td>12</td>
+<td>30</td>
+<td>20</td>
+<td>{3, 5}</td>
+<td>3.3.3.3.3</td>
+</tr>
+</tbody><tfoot></tfoot></table>
 ##### Tutorial 3
 * (x,y,z,w)
 * glm : api math & matrices - CPU
