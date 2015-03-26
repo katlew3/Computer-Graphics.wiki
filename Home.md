@@ -8,7 +8,7 @@ Welcome to the Computer-Graphics wiki!
 1. [[Geometric Objects|Geometric Objects]]
 1. [[Coordinates|Coordinates]]
 1. [[Models|Models]]
-1. [[Exam 2|Exam 2]]
+1. [[Exam 2|Exam 2 Preparation]]
 
 ---
 ### HW
