@@ -1,6 +1,7 @@
 ##### Tutorial 3
 * (x,y,z,w)
-
+* glm : api math & matrices - CPU
+* shader - GPU
 ```C
 if(w == 1)
   vector (x,y,z,1) is a position in space
