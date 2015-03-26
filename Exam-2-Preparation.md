@@ -141,3 +141,10 @@ void main(){
 * viewing frustum (rect box) to [-1,1] ^ 3
 * pt between xmin to xmax mapped to interval [-1,1]
 * -(xMax + xmin) / delta X = 1
+
+The *Gamma function* satisfying $\Gamma(n) = (n-1)!\quad\forall
+n\in\mathbb N$ is via through the Euler integral
+
+$$
+\Gamma(z) = \int_0^\infty t^{z-1}e^{-t}dt\,.
+$$
