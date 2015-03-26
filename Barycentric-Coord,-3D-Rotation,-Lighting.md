@@ -39,4 +39,24 @@ if(coord1 ==1, 2 coord == 0) {
 > * Per-light ambient contribution
 
 ### Diffuse Lighting
-*  simulate re-emission from a surface where the re-emittance isn't "ordered"
+*  reflection of light from a surface such that an incident ray is reflected at many angles rather than at just one angle as in the case of specular reflection
+* simulate re-emission from a surface where the re-emittance isn't "ordered"
+* amount of light it emits is controlled by the angle at which the light hits the surface
+
+* In order to calculate the diffuse lighting value, we need a number of pieces of information:
+ * the angle between the surface and the light
+ * the diffuse intensity of the light
+ * the diffuse reflectance of the material
+
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Lambert2.gif/220px-Lambert2.gif)
+
+### Specular Lighting
+* mirror-like reflection of light (or of other kinds of wave) from a surface, in which light from a single incoming direction (a ray) is reflected into a single outgoing direction
+
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Reflection_angles.svg/170px-Reflection_angles.svg.png)
+
+* Bidirectional Reflection Distribution Function
+* light out = BRDF(light in, material)
+
+* ray tracing - light, particle
+* global illumination - wave
