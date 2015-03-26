@@ -15,4 +15,5 @@ if(coord1 ==1, 2 coord == 0) {
 ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXJUNOd0wFjMsK99yDbecQcXwo4PHa-P2yz0Y6lXbQEHweq_z6)
 
 #### 3D Rotation
-* https://www.siggraph.org/education/materials/HyperGraph/modeling/mod_tran/3drota.htm
+* ![Rotate about x,y,z](http://math.kennesaw.edu/~plaval/math4490/rotgen.pdf)
+* ![Rotate about arbitrary axis](https://www.siggraph.org/education/materials/HyperGraph/modeling/mod_tran/3drota.htm)
