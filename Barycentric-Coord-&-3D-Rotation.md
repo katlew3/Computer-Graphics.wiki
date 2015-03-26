@@ -17,3 +17,4 @@ if(coord1 ==1, 2 coord == 0) {
 #### 3D Rotation
 * [Rotate about x,y,z](http://math.kennesaw.edu/~plaval/math4490/rotgen.pdf)
 * [Rotate about arbitrary axis](https://www.siggraph.org/education/materials/HyperGraph/modeling/mod_tran/3drota.htm)
+* [More equations](http://inside.mines.edu/fs_home/gmurray/ArbitraryAxisRotation/)
