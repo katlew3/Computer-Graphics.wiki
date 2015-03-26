@@ -27,7 +27,15 @@ if(coord1 ==1, 2 coord == 0) {
 
 # Lighting
 ### Ambient Lighting
+* Ambient lighting is used to simulate the "radiant" effect in lighting, that is, the effect of light which is "bouncing around" the environment which otherwise isn't accounted for by your lighting model.
+* global light can be thought of as "light that is always there"
 * a fixed-intensity and fixed-color light source that affects all objects in the scene equally
+
 ![](http://http.developer.nvidia.com/CgTutorial/elementLinks/fig5_4.jpg)
 
+* ambient light was handled as a setting declaring each surface's ambient reflectance (a colour), with a set of two "light sources" which would be reflected.
+ ? Global ambient light
+ Per-light ambient contribution
+
 ### Diffuse Lighting
+*  simulate re-emission from a surface where the re-emittance isn't "ordered"
