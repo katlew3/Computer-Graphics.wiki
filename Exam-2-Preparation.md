@@ -142,9 +142,12 @@ void main(){
 * pt between xmin to xmax mapped to interval [-1,1]
 * -(xMax + xmin) / delta X = 1
 
-The *Gamma function* satisfying $\Gamma(n) = (n-1)!\quad\forall
-n\in\mathbb N$ is via through the Euler integral
+##### Wiki
+> 3D region which is visible on the screen, the "viewing frustum", which is formed by a clipped pyramid
+> space in the modeled world that may appear on the screen;
+> field of view of the notional camera
+> view frustum is typically obtained by taking a frustum—that is a truncation with parallel planes—of the pyramid of vision, which is the adaptation of (idealized) cone of vision that a camera or eye would have to the rectangular viewports
+> View frustum culling is the process of removing objects that lie completely outside the viewing frustum from the rendering process.
+> Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
 
-$$
-\Gamma(z) = \int_0^\infty t^{z-1}e^{-t}dt\,.
-$$
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/525px-ViewFrustum.svg.png)
