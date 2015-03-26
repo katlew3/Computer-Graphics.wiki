@@ -36,7 +36,7 @@ if(coord1 ==1, 2 coord == 0) {
 * ambient light was handled as a setting declaring each surface's ambient reflectance (a colour), with a set of two "light sources" which would be reflected.
 
 > Global ambient light
- Per-light ambient contribution
+> Per-light ambient contribution
 
 ### Diffuse Lighting
 *  simulate re-emission from a surface where the re-emittance isn't "ordered"
