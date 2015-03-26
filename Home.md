@@ -8,7 +8,7 @@ Welcome to the Computer-Graphics wiki!
 1. [[Geometric Objects|Geometric Objects]]
 1. [[Coordinates|Coordinates]]
 1. [[Models|Models]]
-1. [[Barycentric Coordinates | Barycentric Coordinates]]
+1. [[Barycentric Coord && 3D Rotation | Barycentric Coord && 3D Rotation]]
 1. [[Exam 2|Exam 2 Preparation]]
 
 ---
