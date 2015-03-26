@@ -13,7 +13,7 @@
 (twenty faces)</td>
 </tr>
 <tr style="vertical-align: bottom;">
-<td width="120"><a href="/wiki/File:Tetrahedron.svg" class="image"><img alt="Tetrahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/80px-Tetrahedron.svg.png" width="80" height="76" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/120px-Tetrahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/160px-Tetrahedron.svg.png 2x" data-file-width="570" data-file-height="540"></a><br>
+<td width="120"><a href="/wiki/File:Tetrahedron.svg" class="image"><img alt="Tetrahedron.svg" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/80px-Tetrahedron.svg.png" width="80" height="76" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/120px-Tetrahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/160px-Tetrahedron.svg.png 2x" data-file-width="570" data-file-height="540"></a><br>
 <p><small>(<a href="/wiki/File:Tetrahedron.gif" title="File:Tetrahedron.gif">Animation</a>)</small></p>
 </td>
 <td width="120" style="padding-top: 4pt;"><a href="/wiki/File:Hexahedron.svg" class="image"><img alt="Hexahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/80px-Hexahedron.svg.png" width="80" height="89" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/120px-Hexahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/160px-Hexahedron.svg.png 2x" data-file-width="540" data-file-height="600"></a><br>
