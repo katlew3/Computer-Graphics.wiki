@@ -1,4 +1,5 @@
 ### Platonic Solids
+<table border="border" style="margin: 1em auto; text-align: center; border-collapse: collapse; border: 1pt solid #aaa;">
 <tbody><tr>
 <td><a href="/wiki/Tetrahedron" title="Tetrahedron">Tetrahedron</a><br>
 (four faces)</td>
@@ -28,7 +29,7 @@
 <p><small>(<a href="/wiki/File:Icosahedron.gif" title="File:Icosahedron.gif">Animation</a>)</small></p>
 </td>
 </tr>
-</tbody>
+</tbody></table>
 
 ##### Tutorial 3
 * (x,y,z,w)
