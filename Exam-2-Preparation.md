@@ -146,8 +146,25 @@ void main(){
 > 3D region which is visible on the screen, the "viewing frustum", which is formed by a clipped pyramid
 * space in the modeled world that may appear on the screen;
 * field of view of the notional camera
-> view frustum is typically obtained by taking a frustum—that is a truncation with parallel planes—of the pyramid of vision, which is the adaptation of (idealized) cone of vision that a camera or eye would have to the rectangular viewports
-> View frustum culling is the process of removing objects that lie completely outside the viewing frustum from the rendering process.
-> Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
+* view frustum is typically obtained by taking a frustum—that is a truncation with parallel planes—of the pyramid of vision, which is the adaptation of (idealized) cone of vision that a camera or eye would have to the rectangular viewports
+* View frustum culling is the process of removing objects that lie completely outside the viewing frustum from the rendering process.
+* Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
 
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/525px-ViewFrustum.svg.png)
+
+##### OFF objects
+| 4 vertices | 4 faces (normals)
+| geometry |
+| connectivity (index buffer)
+
+* using normal for lighting
+* can you use faces in vertex shader?
+ * no, vertex shaders are used for vertices, move vertex
+* once you have face normals, compute face normals
+* use all face normals & take avg between them
+* When does avg of face normals fail to give you a good vertex normal?
+ * If it was concave like a saddle
+
+##### Half Edges
+* encode connectivity, goes from point to point, walks around vertices
+* planar graph to walk through at a vertex you can walk to your neighbor
