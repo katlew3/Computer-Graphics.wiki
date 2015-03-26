@@ -157,6 +157,7 @@ void main(){
 | geometry |
 | connectivity (index buffer)
 
+##### Normals for lighting
 * using normal for lighting
 * can you use faces in vertex shader?
  * no, vertex shaders are used for vertices, move vertex
@@ -166,5 +167,11 @@ void main(){
  * If it was concave like a saddle
 
 ##### Half Edges
-* encode connectivity, goes from point to point, walks around vertices
-* planar graph to walk through at a vertex you can walk to your neighbor
+* data structure holds information of vertices, edges and faces, 
+* each edge is decomposed into two halfedges with opposite orientations.
+* A halfedge stores 
+ * 1 face 
+ * 1 vertex 
+
+> encode connectivity, goes from point to point, walks around vertices
+> * planar graph to walk through at a vertex you can walk to your neighbor
