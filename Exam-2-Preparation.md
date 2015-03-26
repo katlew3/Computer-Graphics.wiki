@@ -188,3 +188,9 @@ void main(){
 * find axis, use axis to create bounding box
 * Principle component analysis
 ![](http://www.gamasutra.com/features/20000203/lander_figure_03.gif)
+![](https://hewjunwei.files.wordpress.com/2013/01/260113_pointswithobb.png)
+
+1. Quad tree / k-d tree (planes)
+* The region quadtree represents a partition of space in two dimensions by decomposing the region into four equal quadrants, subquadrants, and so on with each leaf node containing data corresponding to a specific subregion.
+* If a region quadtree is used to represent a set of point data (such as the latitude and longitude of a set of cities), regions are subdivided until each leaf contains at most a single point.
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Point_quadtree.svg/500px-Point_quadtree.svg.png)
