@@ -52,6 +52,10 @@ if(coord1 ==1, 2 coord == 0) {
 
 ### Specular Lighting
 * mirror-like reflection of light (or of other kinds of wave) from a surface, in which light from a single incoming direction (a ray) is reflected into a single outgoing direction
+> Specularity : the quantity used in three-dimensional (3D) rendering which represents the amount of reflectivity a surface has
+
+* specularity [0...1], give it a power
+* as specularity goes up, light gets dimmer
 
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Reflection_angles.svg/170px-Reflection_angles.svg.png)
 
@@ -60,3 +64,4 @@ if(coord1 ==1, 2 coord == 0) {
 
 * ray tracing - light, particle
 * global illumination - wave
+
