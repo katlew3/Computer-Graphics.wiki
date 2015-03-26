@@ -1,3 +1,35 @@
+### Platonic Solids
+<tbody><tr>
+<td><a href="/wiki/Tetrahedron" title="Tetrahedron">Tetrahedron</a><br>
+(four faces)</td>
+<td><a href="/wiki/Cube" title="Cube">Cube</a> or <a href="/wiki/Hexahedron" title="Hexahedron">hexahedron</a><br>
+(six faces)</td>
+<td><a href="/wiki/Octahedron" title="Octahedron">Octahedron</a><br>
+(eight faces)</td>
+<td><a href="/wiki/Dodecahedron" title="Dodecahedron">Dodecahedron</a><br>
+(twelve faces)</td>
+<td><a href="/wiki/Icosahedron" title="Icosahedron">Icosahedron</a><br>
+(twenty faces)</td>
+</tr>
+<tr style="vertical-align: bottom;">
+<td width="120"><a href="/wiki/File:Tetrahedron.svg" class="image"><img alt="Tetrahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/80px-Tetrahedron.svg.png" width="80" height="76" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/120px-Tetrahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/160px-Tetrahedron.svg.png 2x" data-file-width="570" data-file-height="540"></a><br>
+<p><small>(<a href="/wiki/File:Tetrahedron.gif" title="File:Tetrahedron.gif">Animation</a>)</small></p>
+</td>
+<td width="120" style="padding-top: 4pt;"><a href="/wiki/File:Hexahedron.svg" class="image"><img alt="Hexahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/80px-Hexahedron.svg.png" width="80" height="89" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/120px-Hexahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/160px-Hexahedron.svg.png 2x" data-file-width="540" data-file-height="600"></a><br>
+<p><small>(<a href="/wiki/File:Hexahedron.gif" title="File:Hexahedron.gif">Animation</a>)</small></p>
+</td>
+<td width="120"><a href="/wiki/File:Octahedron.svg" class="image"><img alt="Octahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/80px-Octahedron.svg.png" width="80" height="79" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/120px-Octahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/0/07/Octahedron.svg/160px-Octahedron.svg.png 2x" data-file-width="840" data-file-height="832"></a><br>
+<p><small>(<a href="/wiki/File:Octahedron.gif" title="File:Octahedron.gif">Animation</a>)</small></p>
+</td>
+<td width="120"><a href="/wiki/File:Dodecahedron.svg" class="image"><img alt="Dodecahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/80px-Dodecahedron.svg.png" width="80" height="80" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/120px-Dodecahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dodecahedron.svg/160px-Dodecahedron.svg.png 2x" data-file-width="300" data-file-height="300"></a><br>
+<p><small>(<a href="/wiki/File:Dodecahedron.gif" title="File:Dodecahedron.gif">Animation</a>)</small></p>
+</td>
+<td width="120"><a href="/wiki/File:Icosahedron.svg" class="image"><img alt="Icosahedron.svg" src="//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/80px-Icosahedron.svg.png" width="80" height="77" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/120px-Icosahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Icosahedron.svg/160px-Icosahedron.svg.png 2x" data-file-width="385" data-file-height="370"></a><br>
+<p><small>(<a href="/wiki/File:Icosahedron.gif" title="File:Icosahedron.gif">Animation</a>)</small></p>
+</td>
+</tr>
+</tbody>
+
 ##### Tutorial 3
 * (x,y,z,w)
 * glm : api math & matrices - CPU
@@ -205,3 +237,10 @@ void main(){
 
 * BSP trees containing the static geometry of a scene are often used together with a Z-buffer, to correctly merge movable objects such as doors and characters onto the background scene. 
 * provides a convenient way to store and retrieve spatial information about polygons in a scene
+
+* cube - 6 degrees of freedom
+* x,y,z different direction
+ * 3 rotational
+ * 3 translational degrees of freedom
+ * last degree of freedom - moving about axis
+* sphere has only 3 degrees of freedom
