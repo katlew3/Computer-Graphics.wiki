@@ -34,6 +34,7 @@ if(coord1 ==1, 2 coord == 0) {
 ![](http://http.developer.nvidia.com/CgTutorial/elementLinks/fig5_4.jpg)
 
 * ambient light was handled as a setting declaring each surface's ambient reflectance (a colour), with a set of two "light sources" which would be reflected.
+
 > Global ambient light
  Per-light ambient contribution
 
