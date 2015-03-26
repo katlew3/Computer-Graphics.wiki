@@ -65,3 +65,21 @@ if(coord1 ==1, 2 coord == 0) {
 * ray tracing - light, particle
 * global illumination - wave
 
+#### Raytracing
+* capture depth
+* start from screen, computes exactly what you want to compute
+* shoot out 1 ray, cone tracing
+* loop of spheres organize them against hierarchy
+ * data structure - hierarchy
+* test intersection of obj - finding the closest point
+
+**Wiki**
+* generating an image by tracing the path of light through pixels in an image plane and simulating the effects of its encounters with virtual objects.
+* send rays away from the camera
+* overwhelming majority of light rays from a given light source do not make it directly into the viewer's eye, a "forward" simulation could potentially waste a tremendous amount of computation on light paths that are never recorded.
+* shortcut taken in raytracing is to presuppose that a given ray intersects the view frame. After either a maximum number of reflections or a ray traveling a certain distance without intersection, the ray ceases to travel and the pixel's value is updated.
+
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ray_trace_diagram.svg/300px-Ray_trace_diagram.svg.png)
+
+#### Global Illumination
+* A "global illumination model" adds to the local model the light that is reflected from other surfaces to the current surface
