@@ -88,6 +88,56 @@
 <td>3.3.3.3.3</td>
 </tr>
 </tbody><tfoot></tfoot></table>
+***
+<table class="wikitable">
+<caption>Cartesian coordinates</caption>
+<tbody><tr>
+<th>Figure</th>
+<th colspan="2"><a href="/wiki/Tetrahedron" title="Tetrahedron">Tetrahedron</a></th>
+<th><a href="/wiki/Octahedron" title="Octahedron">Octahedron</a></th>
+<th><a href="/wiki/Cube" title="Cube">Cube</a></th>
+<th><a href="/wiki/Regular_icosahedron" title="Regular icosahedron">Icosahedron</a></th>
+<th><a href="/wiki/Dodecahedron" title="Dodecahedron">Dodecahedron</a></th>
+</tr>
+<tr align="center">
+<th>Vertices</th>
+<td colspan="2">4</td>
+<td>6 (2×3)</td>
+<td>8</td>
+<td>12 (4×3)</td>
+<td>20 (8+4×3)</td>
+</tr>
+<tr valign="top" align="center">
+<th valign="center">Coordinates</th>
+<td>(1,1,1)<br>
+(1,−1,−1)<br>
+(−1,1,−1)<br>
+(−1,−1,1)</td>
+<td>(-1,-1,-1)<br>
+(-1,1,1)<br>
+(1,-1,1)<br>
+(1,1,-1)</td>
+<td>(±1, 0, 0)<br>
+(0, ±1, 0)<br>
+(0, 0, ±1)</td>
+<td>(±1, ±1, ±1)</td>
+<td>&nbsp;<br>
+(0, ±1, ±φ)<br>
+(±1, ±φ, 0)<br>
+(±φ, 0, ±1)</td>
+<td>(±1, ±1, ±1)<br>
+(0, ±1/<i>φ</i>, ±<i>φ</i>)<br>
+(±1/<i>φ</i>, ±<i>φ</i>, 0)<br>
+(±<i>φ</i>, 0, ±1/<i>φ</i>)</td>
+</tr>
+<tr align="center">
+<th>Image</th>
+<td colspan="2"><a href="/wiki/File:CubeAndStel.svg" class="image"><img alt="CubeAndStel.svg" src="http://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/CubeAndStel.svg/120px-CubeAndStel.svg.png" width="120" height="109" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/e/ed/CubeAndStel.svg/180px-CubeAndStel.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/e/ed/CubeAndStel.svg/240px-CubeAndStel.svg.png 2x" data-file-width="210" data-file-height="190"></a></td>
+<td colspan="2"><a href="/wiki/File:Dual_Cube-Octahedron.svg" class="image"><img alt="Dual Cube-Octahedron.svg" src="http://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Dual_Cube-Octahedron.svg/120px-Dual_Cube-Octahedron.svg.png" width="120" height="121" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Dual_Cube-Octahedron.svg/180px-Dual_Cube-Octahedron.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Dual_Cube-Octahedron.svg/240px-Dual_Cube-Octahedron.svg.png 2x" data-file-width="744" data-file-height="749"></a></td>
+<td><a href="/wiki/File:Icosahedron-golden-rectangles.svg" class="image"><img alt="Icosahedron-golden-rectangles.svg" src="http://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Icosahedron-golden-rectangles.svg/130px-Icosahedron-golden-rectangles.svg.png" width="130" height="120" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Icosahedron-golden-rectangles.svg/195px-Icosahedron-golden-rectangles.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Icosahedron-golden-rectangles.svg/260px-Icosahedron-golden-rectangles.svg.png 2x" data-file-width="500" data-file-height="463"></a></td>
+<td><a href="/wiki/File:Cube_in_dodecahedron.png" class="image"><img alt="Cube in dodecahedron.png" src="http://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Cube_in_dodecahedron.png/130px-Cube_in_dodecahedron.png" width="130" height="125" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/1/16/Cube_in_dodecahedron.png/195px-Cube_in_dodecahedron.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/1/16/Cube_in_dodecahedron.png/260px-Cube_in_dodecahedron.png 2x" data-file-width="476" data-file-height="457"></a></td>
+</tr>
+</tbody></table>
 ##### Tutorial 3
 * (x,y,z,w)
 * glm : api math & matrices - CPU
