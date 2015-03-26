@@ -15,29 +15,7 @@ if(coord1 ==1, 2 coord == 0) {
 ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXJUNOd0wFjMsK99yDbecQcXwo4PHa-P2yz0Y6lXbQEHweq_z6)
 
 #### 3D Rotation
-***
-<dl>
-<dd><img class="mwe-math-fallback-image-inline tex" alt="
-\begin{alignat}{1}
-R_x(\theta) &amp;= \begin{bmatrix}
-1 &amp; 0 &amp; 0 \\
-0 &amp; \cos \theta &amp;  -\sin \theta \\[3pt]
-0 &amp; \sin \theta  &amp;  \cos \theta \\[3pt]
-\end{bmatrix} \\[6pt]
-R_y(\theta) &amp;= \begin{bmatrix}
-\cos \theta &amp; 0 &amp; \sin \theta \\[3pt]
-0 &amp; 1 &amp; 0 \\[3pt]
--\sin \theta &amp; 0 &amp; \cos \theta \\
-\end{bmatrix} \\[6pt]
-R_z(\theta) &amp;= \begin{bmatrix}
-\cos \theta &amp;  -\sin \theta &amp; 0 \\[3pt]
-\sin \theta &amp; \cos \theta &amp; 0\\[3pt]
-0 &amp; 0 &amp; 1\\
-\end{bmatrix}
-\end{alignat}
-" src="//upload.wikimedia.org/math/2/8/5/2851c9dc2031127e6dacfb84b96446d8.png"></dd>
-</dl>
-***
+![](http://upload.wikimedia.org/math/2/8/5/2851c9dc2031127e6dacfb84b96446d8.png)
 * [Rotate about x,y,z](http://math.kennesaw.edu/~plaval/math4490/rotgen.pdf)
 * [Rotate about arbitrary axis](https://www.siggraph.org/education/materials/HyperGraph/modeling/mod_tran/3drota.htm)
 * [More equations](http://inside.mines.edu/fs_home/gmurray/ArbitraryAxisRotation/)
