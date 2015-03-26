@@ -192,7 +192,16 @@ void main(){
 ![](http://www.gamasutra.com/features/20000203/lander_figure_03.gif)
 ![](https://hewjunwei.files.wordpress.com/2013/01/260113_pointswithobb.png)
 
-##### Quad tree / k-d tree (planes)
+##### Quad tree (type of k-d tree)
 * The region quadtree represents a partition of space in two dimensions by decomposing the region into four equal quadrants, subquadrants, and so on with each leaf node containing data corresponding to a specific subregion.
 * If a region quadtree is used to represent a set of point data (such as the latitude and longitude of a set of cities), regions are subdivided until each leaf contains at most a single point.
-![](http://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Point_quadtree.svg/500px-Point_quadtree.svg.png)
+
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Point_quadtree.svg/300px-Point_quadtree.svg.png)
+
+##### Binary Space Partitioning
+* process of recursively dividing a scene into two until the partitioning satisfies one or more requirements.
+* generalization of other spatial tree structures such as k-d trees and quadtrees, one where hyperplanes that partition the space may have any orientation, rather than being aligned with the coordinate axes as they are in k-d trees or quadtrees. 
+* the scene is divided until each node of the BSP tree contains only polygons that can render in arbitrary order
+
+* BSP trees containing the static geometry of a scene are often used together with a Z-buffer, to correctly merge movable objects such as doors and characters onto the background scene. 
+* provides a convenient way to store and retrieve spatial information about polygons in a scene
