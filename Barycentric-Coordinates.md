@@ -1,0 +1,16 @@
+* non-orthogonal coordinates system
+```C
+if(coord1 == 0 && ( 0 <= 2 coord <= 1)) {
+ located on edge
+}
+if(coord1 ==1, 2 coord == 0) {
+ located at vertex
+}
+```
+* Gouraud shading
+ * create smooth lighting on polygonal surfaces without having to calculate lighting for each pixel
+ * Using the shading of a triangle as an example, suppose a pure colour is assigned to each vertex. 
+ * Using the normalized barycentric coordinates of each point within the triangle, the ratio of colour from each vertex is applied to each pixel.
+ * The result is a smooth transition of colour throughout the triangle
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXJUNOd0wFjMsK99yDbecQcXwo4PHa-P2yz0Y6lXbQEHweq_z6)
+
