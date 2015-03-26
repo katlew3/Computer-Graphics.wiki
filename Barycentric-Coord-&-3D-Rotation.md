@@ -15,6 +15,7 @@ if(coord1 ==1, 2 coord == 0) {
 ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXJUNOd0wFjMsK99yDbecQcXwo4PHa-P2yz0Y6lXbQEHweq_z6)
 
 #### 3D Rotation
+***
 <dl>
 <dd><img class="mwe-math-fallback-image-inline tex" alt="
 \begin{alignat}{1}
