@@ -358,6 +358,6 @@ void main(){
 ##### Page 1
 ![](http://s6.postimg.org/z6mh7739t/exam2_Notes1.jpg)
 ##### Page 2
-![](http://postimg.org/image/kfn3vj9sd/exam2_Notes2.jpg)
+![](http://s6.postimg.org/k2vppcrio/exam2_Notes2.jpg)
 ##### Page 3
-![](http://postimg.org/image/q2jgt0cb1/exam2_Notes3.jpg)
+![](http://s6.postimg.org/q2jgt0cb1/exam2_Notes3.jpg)
