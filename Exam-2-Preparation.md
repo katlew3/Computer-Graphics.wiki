@@ -356,7 +356,7 @@ void main(){
 
 ##### Exam 2 Notes
 ##### Page 1
-![](http://postimg.org/image/z42lkczm5/)
+![](http://s6.postimg.org/9y1ndiyc0/exam2_Notes1.jpg)
 ##### Page 2
 ![](http://postimg.org/image/kfn3vj9sd/)
 ##### Page 3
