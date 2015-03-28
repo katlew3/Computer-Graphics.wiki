@@ -361,3 +361,15 @@ void main(){
 ![](http://s6.postimg.org/k2vppcrio/exam2_Notes2.jpg)
 ##### Page 3
 ![](http://s6.postimg.org/rhl1hqde8/exam2_Notes3.jpg)
+
+### Exam 2 Sample Test
+##### Page 1
+![](http://s6.postimg.org/6xkswzn0w/exam2_Sample1.jpg)
+##### Page 2
+![](http://s6.postimg.org/s8id1955c/exam2_Sample2.jpg)
+##### Page 3
+![](http://s6.postimg.org/54hw8o1u8/exam2_Sample3.jpg)
+##### Page 4
+![](http://s6.postimg.org/5nmzhxt8w/exam2_Sample4.jpg)
+##### Page 5
+![](http://s6.postimg.org/rbgj64j0w/exam2_Sample5.jpg)
