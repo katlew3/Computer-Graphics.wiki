@@ -369,7 +369,7 @@ void main(){
 ![](http://s6.postimg.org/s8id1955c/exam2_Sample2.jpg)
 ##### Page 3
 ![](http://s6.postimg.org/54hw8o1u8/exam2_Sample3.jpg)
-** 2c. **
+**2c.**
 * specify vertex array w/ vertices
 * specify index array for vertex array / create buffer w/ indices
 * geometry, vertex, connectivity
