@@ -27,7 +27,8 @@ if(coord1 ==1, 2 coord == 0) {
 #### 3D Rotation Trackball
 * camera moves on a virtual sphere
 * screen location in 2D projects onto the virtual sphere in 3D 
-* [Trackball Resource](http://www.cs.olemiss.edu/~jxue/teaching/csci581_F12/notes/581F12_w4_trackball.pdf)
+* [Trackball Resource](http://twu.seanho.com/09spr/cmpt370/lectures/15-quaternions.pdf)
+* [Trackball Resource 2](http://www.cs.olemiss.edu/~jxue/teaching/csci581_F12/notes/581F12_w4_trackball.pdf)
 
 # Lighting
 ### Ambient Lighting
