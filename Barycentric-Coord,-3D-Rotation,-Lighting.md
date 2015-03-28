@@ -88,3 +88,8 @@ if(coord1 ==1, 2 coord == 0) {
 
 #### Global Illumination
 * A "global illumination model" adds to the local model the light that is reflected from other surfaces to the current surface
+
+(Lighting Tutorial)[http://ogldev.atspace.co.uk/www/tutorial18/tutorial18.html]
+* Phong Shading
+ * vertex normal is the average of the normals of all the triangles that share the vertex. Instead of having the vertex shader calculate the diffuse light we only pass through the vertex normal as an attribute to the fragment shader and nothing more. The rasterizer will get three different normals and will need to interpolate between them. 
+ * fragment shader will be invoked for each pixel with the specific normal for this pixel. We can then calculate the diffuse light at the pixel level using that specific normal. The result will be a lighting effect which nicely changes across the triangle face and between neighboring triangles
