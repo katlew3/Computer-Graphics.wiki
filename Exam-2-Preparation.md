@@ -360,4 +360,4 @@ void main(){
 ##### Page 2
 ![](http://s6.postimg.org/k2vppcrio/exam2_Notes2.jpg)
 ##### Page 3
-![](http://s6.postimg.org/q2jgt0cb1/exam2_Notes3.jpg)
+![](http://s6.postimg.org/3mwfx3x3k/exam2_Notes1.jpg)
