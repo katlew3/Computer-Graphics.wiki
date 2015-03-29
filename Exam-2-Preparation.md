@@ -390,3 +390,6 @@ void main(){
 * _An affine transformation does not necessarily preserve angles between lines or distances between points, but preserves ratios of distances between points lying on a straight line_
 * affine space (general) can be thought of as Euclidean space (specific)
  * In affine coordinates, which include Cartesian coordinates in Euclidean spaces, each output coordinate of an affine map is a linear function of all input coordinates. 
+
+#### Conic
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Conic_sections_with_plane.svg/300px-Conic_sections_with_plane.svg.png)
