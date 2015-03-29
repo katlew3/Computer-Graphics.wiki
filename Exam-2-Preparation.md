@@ -403,3 +403,6 @@ void main(){
 
 * Perspective -distance from Center of projection to projection plane finite 
 * Parallel – distance from Center of projection to projection plane infinite
+
+#### Hue Saturation Light Mel
+![](http://spatial-analyst.net/ILWIS/htm/images/colsep3.gif)
