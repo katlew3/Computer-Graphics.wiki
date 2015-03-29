@@ -393,3 +393,13 @@ void main(){
 
 #### Conic
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Conic_sections_with_plane.svg/300px-Conic_sections_with_plane.svg.png)
+
+#### Projection
+> Projection Reference Point (PRP) defines the Center of Projection and Direction of Projection (DOP)
+> * PRP given in VRC coordinate system (its position is given relative to the VRP)
+  * parallel projection - direction of projection (DOP) is from projection reference pt to center window, and all projectors are parallel.
+  * Orthographic projection - Direction of Projection perpendicular to PP
+ *  perspective projection - Center of Projection is the Projection Reference Pt
+
+* Perspective -distance from Center of projection to projection plane finite 
+* Parallel – distance from Center of projection to projection plane infinite
