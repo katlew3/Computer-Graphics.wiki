@@ -383,3 +383,10 @@ void main(){
 ![](http://s6.postimg.org/5nmzhxt8w/exam2_Sample4.jpg)
 ##### Page 5
 ![](http://s6.postimg.org/rbgj64j0w/exam2_Sample5.jpg)
+
+### Affine Transformation
+* function between affine spaces which preserves points, straight lines and planes
+ * sets of parallel lines remain parallel after an affine transformation
+* _An affine transformation does not necessarily preserve angles between lines or distances between points, but preserves ratios of distances between points lying on a straight line_
+* affine space (general) can be thought of as Euclidean space (specific)
+ * In affine coordinates, which include Cartesian coordinates in Euclidean spaces, each output coordinate of an affine map is a linear function of all input coordinates. 
