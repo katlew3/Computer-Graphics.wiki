@@ -379,6 +379,50 @@ void main(){
 * glDrawArrays(GL_TRIANGLE_STRIP)
 * glDrawElements(GL_TRIANGLE_STRIP)
 ```
+
+```C++
+void drawLines(void)
+{
+    glMatrixMode(GL_MODELVIEW);
+    glLoadIdentity();
+    
+    glPushMatrix();
+
+    //TETAEDRON BY HAND
+    glBegin(GL_TRIANGLES);
+
+    //front triangle
+    glColor4f(1.0f, 0.0f, 0.0f, 1.0f);
+    glVertex3f(0.0f, 5.0f, 0.0f);
+    glVertex3f( -5.0f, -5.0f, 0.0f);
+    glVertex3f( 5.0f,  -5.0f, 0.0f);
+
+    //right side triangle
+    //left side triangle
+    //bottom triangle
+    glEnd();
+
+}
+
+void init()
+{
+    /*glClearDepth(1.0f);
+    glEnable(GL_DEPTH_TEST);
+    glDepthFunc(GL_LEQUAL);*/
+    glClearColor(0, 0, 0, 0);
+    glMatrixMode(GL_PROJECTION);
+    glLoadIdentity();
+    glOrtho(-10.0f, 10.0f, -10.0f, 10.0f, -10.0f, 10.0f);//range of x,y,z axis
+    //gluOrtho2D(0.0f, 500.0f, 500.0f, 0.0f);//setup the camera in 2d mode
+
+    glMatrixMode(GL_MODELVIEW);
+    glLoadIdentity();
+}
+
+ //glMatrixMode(GL_MODELVIEW);
+ //glLoadIdentity();
+}
+```
 ##### Page 4
 ![](http://s6.postimg.org/5nmzhxt8w/exam2_Sample4.jpg)
 * middle point curve = (0,10)
