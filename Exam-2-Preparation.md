@@ -325,6 +325,7 @@ void main(){
 * yMax - yMin
 * Problem : AABBs need to be recreated every time the object changes orientation. 
  * every vertex must be transformed by the object’s matrix and the minimum and maximum extents must be calculated.
+
 ##### Object Oriented Bounding Box
 * find axis, use axis to create bounding box
 * Principle component analysis
