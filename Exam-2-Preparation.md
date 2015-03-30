@@ -361,6 +361,7 @@ void main(){
 ##### Page 2
 ![](http://s6.postimg.org/k2vppcrio/exam2_Notes2.jpg)
 * scale & zoom are the same thing
+
 ##### Page 3
 ![](http://s6.postimg.org/rhl1hqde8/exam2_Notes3.jpg)
 
