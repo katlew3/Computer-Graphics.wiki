@@ -433,6 +433,14 @@ void init()
 
 ##### Page 5
 ![](http://s6.postimg.org/rbgj64j0w/exam2_Sample5.jpg)
+* ​Were you determining the intensity at (1,1,-1) instead of (0,1,0)? 
+to compute the lighting at 0,1,0 one needs to compute the lighting at the vertices first since 0,1,0 is not a vertex (and hence is not a known object before rasterization). 
+Is there a specific reason you picked (1,1,-1)?
+We need to compute the value for all four top vertices (well 3 suffice, but since the values are all the same by symmetry, let's say 4) 
+When I calculated the intensity for (0,1,0) my solution was 1.
+that is absolutely correct -- provided 0,1,0 is a vertex of the model. However 0,1,0 is not a vertex and therefore we compute its shading by Gouraud shading -- and get a different value
+In the end from the picture you showed that all normals of the vertices were approximately the same ~ 0.6.
+no!  a normal in 3 space has 3 entries. We were computing the value (intensity) of one of R, G or B using the long formula.
 
 ### Affine Transformation
 * function between affine spaces which preserves points, straight lines and planes
