@@ -426,13 +426,17 @@ void init()
 }
 ```
 ##### Page 4
+
 ![](http://s6.postimg.org/5nmzhxt8w/exam2_Sample4.jpg)
+
 * middle point curve = (0,10)
 * Use Quadric Bezier Curve, t = 1/2, P = points (-20,0), (0,20), (20,0)
 ![](http://upload.wikimedia.org/math/2/d/5/2d5e5d58562d8ec2c35f16df98d2b974.png)
 
 ##### Page 5
+
 ![](http://s6.postimg.org/rbgj64j0w/exam2_Sample5.jpg)
+
 * ​Were you determining the intensity at (1,1,-1) instead of (0,1,0)? 
 to compute the lighting at 0,1,0 one needs to compute the lighting at the vertices first since 0,1,0 is not a vertex (and hence is not a known object before rasterization). 
 Is there a specific reason you picked (1,1,-1)?
