@@ -10,6 +10,7 @@ Welcome to the Computer-Graphics wiki!
 1. [[Models|Models]]
 1. [[Barycentric Coord, 3D Rotation, Lighting | Barycentric Coord, 3D Rotation, Lighting]]
 1. [[Exam 2|Exam 2 Preparation]]
+1. [[Exam 3|Exam 3]]
 
 ---
 ### HW
