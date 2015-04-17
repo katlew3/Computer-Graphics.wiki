@@ -30,8 +30,7 @@
 
 ##### Stages of Graphics Pipeline
 1. 3D geometric primitives
-
-* scene is created out of geometric primitives
+ * scene is created out of geometric primitives
 
 2. Modelling and transformation
 
