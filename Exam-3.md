@@ -30,15 +30,19 @@
 
 ##### Stages of Graphics Pipeline
 1. 3D geometric primitives
+
 * scene is created out of geometric primitives
 
 2. Modelling and transformation
+
 * local coordinate system to the 3d world coordinate system. A model of a teapot in abstract is placed in the coordinate system of the 3d world.
 
 3. Camera transformation
+
 * Transform the 3d world coordinate system into the 3d camera coordinate system, with the camera as the origin
 
 4. Lighting
+
 * Illuminate according to lighting and reflectance. If the teapot is a brilliant white color, but in a totally black room, then the camera sees it as black. In this step the effect of lighting and reflections are calculated.[3]
 Projection transformation
 For more details on this topic, see 3D projection.
