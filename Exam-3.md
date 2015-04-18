@@ -79,9 +79,20 @@
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/220px-ViewFrustum.svg.png)
 
 ##### Painter's Algorithm
+* painter's algorithm is an alternative to Z-buffering -> both are solutions to visibility problem
 * The painter's algorithm sorts all the polygons in a scene by their depth and then paints them in this order, farthest to closest
 * ordering used by the algorithm is called a 'depth order'
 * algorithm can fail in some cases, including cyclic overlap or piercing polygons
 
 ##### Z-buffering
-* 
+* more efficient depth buffering
+* When an object is rendered, z coordinate is stored in a z-buffer (the z-buffer or depth buffer)
+ * arranged as a two-dimensional array (x-y) with 1 element/screen pixel. 
+
+```
+if(another object must be rendered in the same pixel)
+    compare(depth1, depth2)
+    override the current pixel if the object is closer to the observer.
+    replace old z-buffer
+```
+Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA z-culling)
