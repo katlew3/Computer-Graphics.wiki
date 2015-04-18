@@ -59,3 +59,21 @@
 
 * The graphics pipeline is well suited to the rendering process because it allows the GPU to function as a stream processor since all vertices and fragments can be thought of as independent. This allows all stages of the pipeline to be used simultaneously for different vertices or fragments as they work their way through the pipe. In addition to pipelining vertices and fragments, their independence allows graphics processors to use parallel processing units to process multiple vertices or fragments in a single stage of the pipeline at the same time.
 
+#### Concepts
+##### View Frustum
+
+* Frustum = xMax - xMin
+* glFrustum(xmin, xmax, ymin, ymax, near, far)
+* viewing frustum (rect box) to [-1,1] ^ 3
+ * **pt between xmin to xmax mapped to interval [-1,1]**
+* -(xMax + xmin) / delta X = 1
+
+##### Wiki
+> 3D region which is visible on the screen, the "viewing frustum", which is formed by a clipped pyramid
+* space in the modeled world that may appear on the screen;
+* field of view of the notional camera
+* view frustum is typically obtained by taking a frustum—that is a truncation with parallel planes—of the pyramid of vision, which is the adaptation of (idealized) cone of vision that a camera or eye would have to the rectangular viewports
+* View frustum culling is the process of removing objects that lie completely outside the viewing frustum from the rendering process.
+* Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
+
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/220px-ViewFrustum.svg.png)
