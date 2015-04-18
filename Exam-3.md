@@ -127,3 +127,9 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 ##### Icosahedron
 * 3D simplex is a platonic solid like an icosahedron
 
+#### Texture Mapping
+* subdivision map in texture space
+* works for each point
+* subdivision scheme
+* flat grid of quad will refine, the same rules apply to an image
+* u,v mapping to s,t and to x,y,z
