@@ -112,5 +112,7 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 
 ##### Bresenham's algorithm
 * quantize line segments, discretize by evaluating Nurb Curve
-
+*  algorithm that determines the points of an n-dimensional raster that should be selected in order to form a close approximation to a straight line between two points. 
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bresenham.svg/300px-Bresenham.svg.png)
+![](http://www.idav.ucdavis.edu/education/GraphicsNotes/Bresenhams-Algorithm/img27.gif)
 ##### Nurbs Curves
