@@ -96,3 +96,10 @@ if(another object must be rendered in the same pixel)
     replace old z-buffer
 ```
 Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA z-culling)
+
+#### Z-Culling
+* early pixel elimination based on depth
+ * consequence of z-buffering, where the depth of each pixel candidate is compared to the depth of existing geometry
+
+* When using a z-buffer, a pixel can be culled (discarded) as soon as its depth is known, which makes it possible to skip the entire process of lighting and texturing a pixel that would not be visible anyway. 
+* While z-buffering allows the geometry to be unsorted, sorting polygons by increasing depth (thus using a reverse painter's algorithm) allows each screen pixel to be rendered fewer times -> increase performance
