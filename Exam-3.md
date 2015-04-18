@@ -97,12 +97,20 @@ if(another object must be rendered in the same pixel)
 ```
 Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA z-culling)
 
-#### Z-Culling
+##### Z-Culling
 * early pixel elimination based on depth
  * consequence of z-buffering, where the depth of each pixel candidate is compared to the depth of existing geometry
 
 * When using a z-buffer, a pixel can be culled (discarded) as soon as its depth is known, which makes it possible to skip the entire process of lighting and texturing a pixel that would not be visible anyway. 
 * While z-buffering allows the geometry to be unsorted, sorting polygons by increasing depth (thus using a reverse painter's algorithm) allows each screen pixel to be rendered fewer times -> increase performance
 
-#### Bump Mapping
-* change appearance of object by randomly perturbing its normal
+##### Bump Mapping
+* change appearance of object by randomly perturbing its surface normal
+* unlike displacement mapping, the surface geometry isn't modified -> faster performance
+* only the surface normal is modified as if the surface had been displaced. 
+* modified surface normal is then used for lighting calculations
+
+##### Bresenham's algorithm
+* quantize line segments, discretize by evaluating Nurb Curve
+
+##### Nurbs Curves
