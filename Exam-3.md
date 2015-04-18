@@ -117,4 +117,13 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bresenham.svg/300px-Bresenham.svg.png)
 ![](http://www.idav.ucdavis.edu/education/GraphicsNotes/Bresenhams-Algorithm/img27.gif)
 ![](http://www.idav.ucdavis.edu/education/GraphicsNotes/Bresenhams-Algorithm/img27.gif)
-##### Nurbs Curves
+
+##### Simplex
+* generalization of the notion of a triangle or tetrahedron to arbitrary dimensions. Specifically, a k-simplex is a k-dimensional polytope which is the convex hull of its k + 1 vertices.
+* vertices are affinely independent
+* regular simplex[1] is a simplex that is also a regular polytope. A regular n-simplex may be constructed from a regular (n − 1)-simplex by connecting a new vertex to all original vertices by the common edge length.
+* dimensions higher than four, there are only three convex regular polytopes: the simplex, the hypercube, and the cross-polytope.[7] In three dimensions, these coincide with the tetrahedron, the cube, and the octahedron
+
+##### Icosahedron
+* 3D simplex is a platonic solid like an icosahedron
+
