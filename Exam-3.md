@@ -13,6 +13,7 @@
 3. hermite
 
 #### NURBS
+http://www.rw-designer.com/NURBS
 * Non-uniform rational basis spline
 * NURBS surfaces are functions of 2 parameters mapping to a surface in 3D space
 * They are invariant under affine transformations:[5] operations like rotations and translations can be applied to NURBS curves and surfaces by applying them to their control points.
