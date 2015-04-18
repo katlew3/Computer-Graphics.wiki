@@ -61,7 +61,7 @@
 
 #### Concepts
 ##### View Frustum
-
+* clip forms view frustum
 * Frustum = xMax - xMin
 * glFrustum(xmin, xmax, ymin, ymax, near, far)
 * viewing frustum (rect box) to [-1,1] ^ 3
@@ -103,3 +103,6 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 
 * When using a z-buffer, a pixel can be culled (discarded) as soon as its depth is known, which makes it possible to skip the entire process of lighting and texturing a pixel that would not be visible anyway. 
 * While z-buffering allows the geometry to be unsorted, sorting polygons by increasing depth (thus using a reverse painter's algorithm) allows each screen pixel to be rendered fewer times -> increase performance
+
+#### Bump Mapping
+* change appearance of object by randomly perturbing its normal
