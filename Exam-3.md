@@ -133,3 +133,8 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 * subdivision scheme
 * flat grid of quad will refine, the same rules apply to an image
 * u,v mapping to s,t and to x,y,z
+
+#### Subdivision
+* 1 step of Doo-Sabin = 2 steps of Simplest
+ * connectivity is the same, but locations will be diff
+* Doo-Sabin rounds out more
