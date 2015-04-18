@@ -77,3 +77,11 @@
 * Rendering these objects would be a waste of time since they are not directly visible. To make culling fast, it is usually done using bounding volumes surrounding the objects rather than the objects themselves
 
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/220px-ViewFrustum.svg.png)
+
+##### Painter's Algorithm
+* The painter's algorithm sorts all the polygons in a scene by their depth and then paints them in this order, farthest to closest
+* ordering used by the algorithm is called a 'depth order'
+* algorithm can fail in some cases, including cyclic overlap or piercing polygons
+
+##### Z-buffering
+* 
