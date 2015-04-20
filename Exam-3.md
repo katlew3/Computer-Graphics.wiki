@@ -139,5 +139,12 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
  * connectivity is the same, but locations will be diff
 * Doo-Sabin rounds out more
 
+* Doo Sabin
+ * replace each vertex with a face
+* Catmull 
+ * 1 face -> 4 faces
+* Simplest
+ * midpoint connect
+![](http://www.renderosity.com/mod/forumpro/media/folder_7/file_347856.jpg)
 ### Resources
 * [Curves & Surfaces](https://www.cs.cmu.edu/~fp/courses/02-graphics/asst4/solution/asst4-sol.pdf?hc_location=ufi)
