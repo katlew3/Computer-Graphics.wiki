@@ -138,3 +138,6 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 * 1 step of Doo-Sabin = 2 steps of Simplest
  * connectivity is the same, but locations will be diff
 * Doo-Sabin rounds out more
+
+### Resources
+* [Curves & Surfaces](https://www.cs.cmu.edu/~fp/courses/02-graphics/asst4/solution/asst4-sol.pdf?hc_location=ufi)
