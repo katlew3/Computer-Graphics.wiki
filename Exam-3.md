@@ -150,3 +150,4 @@ Conclusion : z-buffer allow depth perception: close obj hides a farther one (AKA
 
 ### Resources
 * [Curves & Surfaces](https://www.cs.cmu.edu/~fp/courses/02-graphics/asst4/solution/asst4-sol.pdf?hc_location=ufi)
+* [Bump Mapping pg. 49](http://www.cs.cmu.edu/~djames/15-462/Fall03/notes/09-texture.pdf)
